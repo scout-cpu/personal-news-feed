@@ -1,0 +1,350 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:54:22.891340+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50676390",
+        "section": "hackernews",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "score": 964,
+        "score_label": "964 points",
+        "author": "abedelez",
+        "published": "2026-11-28T10:37:40+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50676390"
+        }
+      },
+      {
+        "id": "hn-50676752",
+        "section": "hackernews",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "score": 305,
+        "score_label": "305 points",
+        "author": "homarp",
+        "published": "2026-11-28T11:57:04+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50676752"
+        }
+      },
+      {
+        "id": "hn-50677861",
+        "section": "hackernews",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "score": 126,
+        "score_label": "126 points",
+        "author": "RiccardoSottini",
+        "published": "2026-11-28T14:09:39+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50677861"
+        }
+      },
+      {
+        "id": "hn-50681538",
+        "section": "hackernews",
+        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+        "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+        "score": 66,
+        "score_label": "66 points",
+        "author": "haunter",
+        "published": "2026-11-28T20:10:36+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50681538"
+        }
+      },
+      {
+        "id": "hn-50679023",
+        "section": "hackernews",
+        "title": "If AI takes every job who will buy things?",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+        "score": 60,
+        "score_label": "60 points",
+        "author": "coryalthoff",
+        "published": "2026-11-28T16:09:11+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50679023"
+        }
+      },
+      {
+        "id": "hn-50678186",
+        "section": "hackernews",
+        "title": "AI Isn't That Dangerous",
+        "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+        "score": 59,
+        "score_label": "59 points",
+        "author": "pretext",
+        "published": "2026-11-28T14:42:41+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50678186"
+        }
+      },
+      {
+        "id": "hn-50677822",
+        "section": "hackernews",
+        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+        "score": 47,
+        "score_label": "47 points",
+        "author": "abijahkaj",
+        "published": "2026-11-28T14:06:19+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50677822"
+        }
+      },
+      {
+        "id": "hn-50680411",
+        "section": "hackernews",
+        "title": "Show HN: Pippin – Message your agents from any device",
+        "url": "https://pippin.chat",
+        "score": 42,
+        "score_label": "42 points",
+        "author": "cwbuilds",
+        "published": "2026-11-28T18:17:58+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50680411"
+        }
+      },
+      {
+        "id": "hn-50685061",
+        "section": "hackernews",
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "score": 32,
+        "score_label": "32 points",
+        "author": "nathan_f77",
+        "published": "2026-11-29T04:43:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50685061"
+        }
+      },
+      {
+        "id": "hn-50684551",
+        "section": "hackernews",
+        "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+        "url": "https://github.com/webbrain-one/webbrain",
+        "score": 24,
+        "score_label": "24 points",
+        "author": "webbrain-one",
+        "published": "2026-11-29T02:52:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50684551"
+        }
+      },
+      {
+        "id": "hn-50684534",
+        "section": "hackernews",
+        "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+        "score": 23,
+        "score_label": "23 points",
+        "author": "qtqtqt",
+        "published": "2026-11-29T02:49:46+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50684534"
+        }
+      },
+      {
+        "id": "hn-50676233",
+        "section": "hackernews",
+        "title": "GTA 6: The AI race to clone the biggest video game for PC",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+        "score": 20,
+        "score_label": "20 points",
+        "author": "rwmj",
+        "published": "2026-11-28T09:59:57+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50676233"
+        }
+      }
+    ],
+    "papers": [],
+    "models": [
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 6645,
+        "score_label": "6,645 likes · 177,012 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Inkling-2-Mini-GGUF",
+        "section": "models",
+        "title": "unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "score": 1701,
+        "score_label": "1,701 likes · 3,621,301 downloads",
+        "author": "unsloth",
+        "published": "2026-11-20T13:09:48.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "section": "models",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "score": 759,
+        "score_label": "759 likes · 473,980 downloads",
+        "author": "prism-ml",
+        "published": "2026-11-24T16:32:20.000Z",
+        "snippet": "text-generation · llama.cpp",
+        "extra_link": null
+      },
+      {
+        "id": "model-SulphurAI/Sulphur-3",
+        "section": "models",
+        "title": "SulphurAI/Sulphur-3",
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "score": 1469,
+        "score_label": "1,469 likes · 759,937 downloads",
+        "author": "SulphurAI",
+        "published": "2026-10-31T20:31:01.000Z",
+        "snippet": "minimax-h3",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "score": 1113,
+        "score_label": "1,113 likes · 1,297,386 downloads",
+        "author": "AtomicChat",
+        "published": "2026-11-20T20:42:23.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-inworld/voice-isolator",
+        "section": "models",
+        "title": "inworld/voice-isolator",
+        "url": "https://huggingface.co/inworld/voice-isolator",
+        "score": 1057,
+        "score_label": "1,057 likes · 22,810 downloads",
+        "author": "inworld",
+        "published": "2026-11-14T02:14:35.000Z",
+        "snippet": "audio-to-audio · inworld-voice-isolation",
+        "extra_link": null
+      },
+      {
+        "id": "model-Lightricks/LTX-2.5",
+        "section": "models",
+        "title": "Lightricks/LTX-2.5",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "score": 13876,
+        "score_label": "13,876 likes · 3,088,512 downloads",
+        "author": "Lightricks",
+        "published": "2026-07-23T07:55:24.000Z",
+        "snippet": "image-to-video · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-llamaindex/OCRia-nano-1",
+        "section": "models",
+        "title": "llamaindex/OCRia-nano-1",
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "score": 418,
+        "score_label": "418 likes · 9,982 downloads",
+        "author": "llamaindex",
+        "published": "2026-11-03T21:44:40.000Z",
+        "snippet": "image-to-text · liteparse",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "score": 374,
+        "score_label": "374 likes · 97,896 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-11-26T13:01:01.000Z",
+        "snippet": "text-generation · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-nvidia/Nemotron-Labs-Image-30B-A3B",
+        "section": "models",
+        "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "score": 397,
+        "score_label": "397 likes · 2,042 downloads",
+        "author": "nvidia",
+        "published": "2026-09-24T21:13:25.000Z",
+        "snippet": "text-to-image · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "section": "newsletters",
+        "title": "[AINews] Inside the exploding Coding Data Market",
+        "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-28T03:45:59+00:00",
+        "snippet": "November 27, 2026 — How frontier labs buy training data.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "section": "newsletters",
+        "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+        "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-27T22:19:18+00:00",
+        "snippet": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how sm…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+        "section": "newsletters",
+        "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+        "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-26T23:02:48+00:00",
+        "snippet": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
+        "extra_link": null
+      }
+    ]
+  }
+}
