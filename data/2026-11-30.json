@@ -1,0 +1,645 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T10:00:06.577278+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50686688",
+        "section": "hackernews",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "score": 633,
+        "score_label": "633 points",
+        "author": "bloopernova",
+        "published": "2026-11-29T10:46:31+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50686688"
+        }
+      },
+      {
+        "id": "hn-50687973",
+        "section": "hackernews",
+        "title": "Google account banned due to Gemini usage?",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "score": 579,
+        "score_label": "579 points",
+        "author": "tarr11",
+        "published": "2026-11-29T14:01:07+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50687973"
+        }
+      },
+      {
+        "id": "hn-50691466",
+        "section": "hackernews",
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "score": 445,
+        "score_label": "445 points",
+        "author": "bifftastic",
+        "published": "2026-11-29T19:54:02+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50691466"
+        }
+      },
+      {
+        "id": "hn-50693649",
+        "section": "hackernews",
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "score": 365,
+        "score_label": "365 points",
+        "author": "nhatcher",
+        "published": "2026-11-29T23:39:37+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50693649"
+        }
+      },
+      {
+        "id": "hn-50692564",
+        "section": "hackernews",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "score": 289,
+        "score_label": "289 points",
+        "author": "nettlin",
+        "published": "2026-11-29T21:46:02+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50692564"
+        }
+      },
+      {
+        "id": "hn-50687817",
+        "section": "hackernews",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "score": 94,
+        "score_label": "94 points",
+        "author": "whatisthiseven",
+        "published": "2026-11-29T13:43:04+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50687817"
+        }
+      },
+      {
+        "id": "hn-50691211",
+        "section": "hackernews",
+        "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+        "url": "https://twitter.com/edandersen/status/2127012038471987306",
+        "score": 48,
+        "score_label": "48 points",
+        "author": "nomilk",
+        "published": "2026-11-29T19:27:42+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50691211"
+        }
+      },
+      {
+        "id": "hn-50690417",
+        "section": "hackernews",
+        "title": "Have You Tried Using Your Agent?",
+        "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/",
+        "score": 38,
+        "score_label": "38 points",
+        "author": "Curiositry",
+        "published": "2026-11-29T18:04:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50690417"
+        }
+      },
+      {
+        "id": "hn-50695970",
+        "section": "hackernews",
+        "title": "Google CEO promises to review Gemini-related Google account bans",
+        "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+        "score": 29,
+        "score_label": "29 points",
+        "author": "cft",
+        "published": "2026-11-30T05:12:15+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50695970"
+        }
+      },
+      {
+        "id": "hn-50688743",
+        "section": "hackernews",
+        "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "score": 26,
+        "score_label": "26 points",
+        "author": "bazzmt",
+        "published": "2026-11-29T15:19:14+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50688743"
+        }
+      },
+      {
+        "id": "hn-50695664",
+        "section": "hackernews",
+        "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+        "url": "https://news.ycombinator.com/item?id=50695664",
+        "score": 23,
+        "score_label": "23 points",
+        "author": "NegativeLatency",
+        "published": "2026-11-30T04:12:57+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50695664"
+        }
+      },
+      {
+        "id": "hn-50691895",
+        "section": "hackernews",
+        "title": "Claude may be putting a negative weight on solutions that are too correct",
+        "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+        "score": 23,
+        "score_label": "23 points",
+        "author": "CGMthrowaway",
+        "published": "2026-11-29T20:39:57+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50691895"
+        }
+      },
+      {
+        "id": "hn-50691356",
+        "section": "hackernews",
+        "title": "GPT Sol 6.2 feels Nerfed",
+        "url": "https://taoofmac.com/space/notes/2026/11/29/1133",
+        "score": 22,
+        "score_label": "22 points",
+        "author": "rcarmo",
+        "published": "2026-11-29T19:41:23+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50691356"
+        }
+      },
+      {
+        "id": "hn-50693970",
+        "section": "hackernews",
+        "title": "Tim Bray: Can AI Be Made Ethical?",
+        "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+        "score": 20,
+        "score_label": "20 points",
+        "author": "BoomerOK",
+        "published": "2026-11-30T00:11:34+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50693970"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2611.35081",
+        "section": "papers",
+        "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+        "url": "https://huggingface.co/papers/2611.35081",
+        "score": 93,
+        "score_label": "93 upvotes",
+        "author": "Mingxiao Li, Zhijian Shu, Wei Yin et al.",
+        "published": "2026-11-24T19:00:00.000Z",
+        "snippet": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35081"
+        }
+      },
+      {
+        "id": "paper-2611.24578",
+        "section": "papers",
+        "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+        "url": "https://huggingface.co/papers/2611.24578",
+        "score": 70,
+        "score_label": "70 upvotes",
+        "author": "Mingda Zhang, Yuanhao Dong, Qiang Huang et al.",
+        "published": "2026-11-17T19:00:00.000Z",
+        "snippet": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay out…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.24578"
+        }
+      },
+      {
+        "id": "paper-2611.36088",
+        "section": "papers",
+        "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+        "url": "https://huggingface.co/papers/2611.36088",
+        "score": 54,
+        "score_label": "54 upvotes",
+        "author": "Jiaming Wang, Yufei Chen, Jiangtao Wu et al.",
+        "published": "2026-11-25T19:00:00.000Z",
+        "snippet": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout d…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.36088"
+        }
+      },
+      {
+        "id": "paper-2611.32172",
+        "section": "papers",
+        "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+        "url": "https://huggingface.co/papers/2611.32172",
+        "score": 44,
+        "score_label": "44 upvotes",
+        "author": "Ming Ma, Wenhao Hu, Qichao Wang et al.",
+        "published": "2026-11-23T19:00:00.000Z",
+        "snippet": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench),…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.32172"
+        }
+      },
+      {
+        "id": "paper-2611.37375",
+        "section": "papers",
+        "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+        "url": "https://huggingface.co/papers/2611.37375",
+        "score": 35,
+        "score_label": "35 upvotes",
+        "author": "1 Team, Junhao Shen, Mingqi Gao et al.",
+        "published": "2026-11-26T19:00:00.000Z",
+        "snippet": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37375"
+        }
+      },
+      {
+        "id": "paper-2611.34703",
+        "section": "papers",
+        "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2611.34703",
+        "score": 32,
+        "score_label": "32 upvotes",
+        "author": "Jiacheng Zhang, Qixing Zhou, Haiyang Wang et al.",
+        "published": "2026-11-25T19:00:00.000Z",
+        "snippet": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.34703"
+        }
+      },
+      {
+        "id": "paper-2611.34043",
+        "section": "papers",
+        "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+        "url": "https://huggingface.co/papers/2611.34043",
+        "score": 25,
+        "score_label": "25 upvotes",
+        "author": "Kwunhang Wong, Yang Bai, Qingyang Bao et al.",
+        "published": "2026-11-24T19:00:00.000Z",
+        "snippet": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, an…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.34043"
+        }
+      },
+      {
+        "id": "paper-2611.36826",
+        "section": "papers",
+        "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+        "url": "https://huggingface.co/papers/2611.36826",
+        "score": 23,
+        "score_label": "23 upvotes",
+        "author": "Shaoping Huang, Chenhui Hu, Zhuoran Jin et al.",
+        "published": "2026-11-26T19:00:00.000Z",
+        "snippet": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expect…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.36826"
+        }
+      },
+      {
+        "id": "paper-2611.36564",
+        "section": "papers",
+        "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+        "url": "https://huggingface.co/papers/2611.36564",
+        "score": 22,
+        "score_label": "22 upvotes",
+        "author": "Weichen Fan, Kairui Hu, Haiwen Diao et al.",
+        "published": "2026-11-25T19:00:00.000Z",
+        "snippet": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human tel…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.36564"
+        }
+      },
+      {
+        "id": "paper-2611.29912",
+        "section": "papers",
+        "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+        "url": "https://huggingface.co/papers/2611.29912",
+        "score": 22,
+        "score_label": "22 upvotes",
+        "author": "Jiarui Guo, Jinkai Zhang, Yuanhong Yu et al.",
+        "published": "2026-11-23T19:00:00.000Z",
+        "snippet": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or image--text records.…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.29912"
+        }
+      },
+      {
+        "id": "paper-2611.35765",
+        "section": "papers",
+        "title": "Agent Learning from Single-Feedback Deployment Experience",
+        "url": "https://huggingface.co/papers/2611.35765",
+        "score": 16,
+        "score_label": "16 upvotes",
+        "author": "Rong-Xi Tan, Yizhuo Li, Wenjie Wang et al.",
+        "published": "2026-11-25T19:00:00.000Z",
+        "snippet": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants to improve as they…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35765"
+        }
+      },
+      {
+        "id": "paper-2611.37854",
+        "section": "papers",
+        "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+        "url": "https://huggingface.co/papers/2611.37854",
+        "score": 15,
+        "score_label": "15 upvotes",
+        "author": "Cao Zhuo, Zhang Yingsheng, Qi Zekun et al.",
+        "published": "2026-11-26T19:00:00.000Z",
+        "snippet": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce,…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37854"
+        }
+      },
+      {
+        "id": "paper-2611.37957",
+        "section": "papers",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "url": "https://arxiv.org/abs/2611.37957",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Sohee Yang, Selcuk Gun, Nora Kassner et al.",
+        "published": "2026-11-27T18:59:57Z",
+        "snippet": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or f…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37955",
+        "section": "papers",
+        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "url": "https://arxiv.org/abs/2611.37955",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Anqi Li, Yijia Weng, Yang You et al.",
+        "published": "2026-11-27T18:59:52Z",
+        "snippet": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounde…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37953",
+        "section": "papers",
+        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+        "url": "https://arxiv.org/abs/2611.37953",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Manush Sanchela, Pritam Anand",
+        "published": "2026-11-27T18:59:45Z",
+        "snippet": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibr…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37952",
+        "section": "papers",
+        "title": "Native Position Reindexing for Sparse Attention",
+        "url": "https://arxiv.org/abs/2611.37952",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Lei Zhu, Zexuan Qiu, Zhiwei Li et al.",
+        "published": "2026-11-27T18:59:26Z",
+        "snippet": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large or…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37948",
+        "section": "papers",
+        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2611.37948",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yaobo Liang, Lin Luo, Chengtang Yao et al.",
+        "published": "2026-11-27T18:59:03Z",
+        "snippet": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37947",
+        "section": "papers",
+        "title": "Agnostic Online Learning with Reliable Abstention",
+        "url": "https://arxiv.org/abs/2611.37947",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Omar Montasser",
+        "published": "2026-11-27T18:59:02Z",
+        "snippet": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37942",
+        "section": "papers",
+        "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+        "url": "https://arxiv.org/abs/2611.37942",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Stephen Chung, Wenyu Du",
+        "published": "2026-11-27T18:58:10Z",
+        "snippet": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major ex…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.37941",
+        "section": "papers",
+        "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+        "url": "https://arxiv.org/abs/2611.37941",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Xiaoshen Han, Jiahang Cao, Xinghang Li et al.",
+        "published": "2026-11-27T18:58:09Z",
+        "snippet": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also per…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 6817,
+        "score_label": "6,817 likes · 211,843 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "section": "models",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "score": 908,
+        "score_label": "908 likes · 554,366 downloads",
+        "author": "prism-ml",
+        "published": "2026-11-24T16:32:20.000Z",
+        "snippet": "text-generation · llama.cpp",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Inkling-2-Mini-GGUF",
+        "section": "models",
+        "title": "unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "score": 1767,
+        "score_label": "1,767 likes · 3,926,671 downloads",
+        "author": "unsloth",
+        "published": "2026-11-20T13:09:48.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-SulphurAI/Sulphur-3",
+        "section": "models",
+        "title": "SulphurAI/Sulphur-3",
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "score": 1538,
+        "score_label": "1,538 likes · 888,085 downloads",
+        "author": "SulphurAI",
+        "published": "2026-10-31T20:31:01.000Z",
+        "snippet": "minimax-h3",
+        "extra_link": null
+      },
+      {
+        "id": "model-kandinskylab/Kandinsky-ImageSR-2.0",
+        "section": "models",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "score": 441,
+        "score_label": "441 likes · 1,744 downloads",
+        "author": "kandinskylab",
+        "published": "2026-11-24T08:51:19.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Lightricks/LTX-2.5",
+        "section": "models",
+        "title": "Lightricks/LTX-2.5",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "score": 14007,
+        "score_label": "14,007 likes · 3,063,511 downloads",
+        "author": "Lightricks",
+        "published": "2026-07-23T07:55:24.000Z",
+        "snippet": "image-to-video · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "score": 434,
+        "score_label": "434 likes · 139,677 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-11-26T13:01:01.000Z",
+        "snippet": "text-generation · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-llamaindex/OCRia-nano-1",
+        "section": "models",
+        "title": "llamaindex/OCRia-nano-1",
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "score": 467,
+        "score_label": "467 likes · 12,632 downloads",
+        "author": "llamaindex",
+        "published": "2026-11-03T21:44:40.000Z",
+        "snippet": "image-to-text · liteparse",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "score": 1177,
+        "score_label": "1,177 likes · 1,470,331 downloads",
+        "author": "AtomicChat",
+        "published": "2026-11-20T20:42:23.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-nvidia/Nemotron-Labs-Image-30B-A3B",
+        "section": "models",
+        "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "score": 461,
+        "score_label": "461 likes · 2,331 downloads",
+        "author": "nvidia",
+        "published": "2026-09-24T21:13:25.000Z",
+        "snippet": "text-to-image · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "section": "newsletters",
+        "title": "[AINews] Inside the exploding Coding Data Market",
+        "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-28T03:45:59+00:00",
+        "snippet": "November 27, 2026 — How frontier labs buy training data.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "section": "newsletters",
+        "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+        "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-27T22:19:18+00:00",
+        "snippet": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how sm…",
+        "extra_link": null
+      }
+    ]
+  }
+}
