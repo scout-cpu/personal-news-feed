@@ -1,0 +1,744 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T17:32:31.062730+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50707834",
+        "section": "hackernews",
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "url": "https://cirg.org/statements/1/",
+        "score": 768,
+        "score_label": "768 points",
+        "author": "nwcs",
+        "published": "2026-11-30T22:55:32+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50707834"
+        }
+      },
+      {
+        "id": "hn-50705136",
+        "section": "hackernews",
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "score": 568,
+        "score_label": "568 points",
+        "author": "Vxtzq",
+        "published": "2026-11-30T19:48:01+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50705136"
+        }
+      },
+      {
+        "id": "hn-50703563",
+        "section": "hackernews",
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "score": 257,
+        "score_label": "257 points",
+        "author": "ersinesen",
+        "published": "2026-11-30T18:11:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50703563"
+        }
+      },
+      {
+        "id": "hn-50707490",
+        "section": "hackernews",
+        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+        "url": "https://bel.belfortlabs.com/",
+        "score": 246,
+        "score_label": "246 points",
+        "author": "solyin",
+        "published": "2026-11-30T22:27:19+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50707490"
+        }
+      },
+      {
+        "id": "hn-50713966",
+        "section": "hackernews",
+        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+        "score": 198,
+        "score_label": "198 points",
+        "author": "gpi",
+        "published": "2026-12-01T12:13:00+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50713966"
+        }
+      },
+      {
+        "id": "hn-50713581",
+        "section": "hackernews",
+        "title": "Show HN: A GUI for polishing the text your coding agent writes",
+        "url": "https://draftmux.raine.dev/",
+        "score": 152,
+        "score_label": "152 points",
+        "author": "rane",
+        "published": "2026-12-01T11:29:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50713581"
+        }
+      },
+      {
+        "id": "hn-50708911",
+        "section": "hackernews",
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "score": 88,
+        "score_label": "88 points",
+        "author": "theahura",
+        "published": "2026-12-01T00:22:15+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50708911"
+        }
+      },
+      {
+        "id": "hn-50716345",
+        "section": "hackernews",
+        "title": "Anthropic suspended us in the most critical time of the year",
+        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+        "score": 66,
+        "score_label": "66 points",
+        "author": "weli",
+        "published": "2026-12-01T15:41:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50716345"
+        }
+      },
+      {
+        "id": "hn-50710011",
+        "section": "hackernews",
+        "title": "From one Claude Code session to a team of agents",
+        "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+        "score": 59,
+        "score_label": "59 points",
+        "author": "staticvar",
+        "published": "2026-12-01T02:30:07+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50710011"
+        }
+      },
+      {
+        "id": "hn-50704044",
+        "section": "hackernews",
+        "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+        "score": 55,
+        "score_label": "55 points",
+        "author": "serpest",
+        "published": "2026-11-30T18:46:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50704044"
+        }
+      },
+      {
+        "id": "hn-50712458",
+        "section": "hackernews",
+        "title": "It seems a Gemini ban might not be limited to just Gemini",
+        "url": "https://flaviocopes.com/google-ai-account-bans/",
+        "score": 52,
+        "score_label": "52 points",
+        "author": "nvmdbljstm",
+        "published": "2026-12-01T08:57:09+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50712458"
+        }
+      },
+      {
+        "id": "hn-50703208",
+        "section": "hackernews",
+        "title": "Compare AI models side by side in a spreadsheet format",
+        "url": "https://gentable.ai/",
+        "score": 50,
+        "score_label": "50 points",
+        "author": "tmslnz",
+        "published": "2026-11-30T17:47:14+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50703208"
+        }
+      },
+      {
+        "id": "hn-50704827",
+        "section": "hackernews",
+        "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+        "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+        "score": 47,
+        "score_label": "47 points",
+        "author": "minimaxir",
+        "published": "2026-11-30T19:30:21+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50704827"
+        }
+      },
+      {
+        "id": "hn-50710315",
+        "section": "hackernews",
+        "title": "Claude silently prevents security camera code from describing ethnicity, age",
+        "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+        "score": 40,
+        "score_label": "40 points",
+        "author": "United857",
+        "published": "2026-12-01T03:16:40+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50710315"
+        }
+      },
+      {
+        "id": "hn-50706892",
+        "section": "hackernews",
+        "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+        "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+        "score": 33,
+        "score_label": "33 points",
+        "author": "tartoran",
+        "published": "2026-11-30T21:43:30+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50706892"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2611.37452",
+        "section": "papers",
+        "title": "When Does Temporal Grounding Help Video Reasoning?",
+        "url": "https://huggingface.co/papers/2611.37452",
+        "score": 66,
+        "score_label": "66 upvotes",
+        "author": "Yan Shu, Thomas De Min, Moreno D'Incà et al.",
+        "published": "2026-11-26T19:00:00.000Z",
+        "snippet": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchma…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.37452"
+        }
+      },
+      {
+        "id": "paper-2611.40972",
+        "section": "papers",
+        "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+        "url": "https://huggingface.co/papers/2611.40972",
+        "score": 55,
+        "score_label": "55 upvotes",
+        "author": "Yi Wang, Xin Zhao, Tian Meng et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40972"
+        }
+      },
+      {
+        "id": "paper-2611.41909",
+        "section": "papers",
+        "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+        "url": "https://huggingface.co/papers/2611.41909",
+        "score": 52,
+        "score_label": "52 upvotes",
+        "author": "Xu He, Runqi Wang, Hejia Chen et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible c…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41909"
+        }
+      },
+      {
+        "id": "paper-2611.40926",
+        "section": "papers",
+        "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+        "url": "https://huggingface.co/papers/2611.40926",
+        "score": 36,
+        "score_label": "36 upvotes",
+        "author": "Qinglong Zhang, Yun Liu, Yunjia Xi et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive dec…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40926"
+        }
+      },
+      {
+        "id": "paper-2611.41506",
+        "section": "papers",
+        "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+        "url": "https://huggingface.co/papers/2611.41506",
+        "score": 31,
+        "score_label": "31 upvotes",
+        "author": "Andrey Chugunov, Maksim Nakhodnov, Aibek Alanov",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigat…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41506"
+        }
+      },
+      {
+        "id": "paper-2611.41879",
+        "section": "papers",
+        "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2611.41879",
+        "score": 25,
+        "score_label": "25 upvotes",
+        "author": "Dong Chen, Shuai Ge, Yu Fu et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilitie…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41879"
+        }
+      },
+      {
+        "id": "paper-2611.40295",
+        "section": "papers",
+        "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+        "url": "https://huggingface.co/papers/2611.40295",
+        "score": 25,
+        "score_label": "25 upvotes",
+        "author": "Minjung Shin, Sooyeon Go, Dongseok Shim et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them on…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40295"
+        }
+      },
+      {
+        "id": "paper-2611.40952",
+        "section": "papers",
+        "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+        "url": "https://huggingface.co/papers/2611.40952",
+        "score": 23,
+        "score_label": "23 upvotes",
+        "author": "Meng Yang, Rongxue Li, Shurui Li et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40952"
+        }
+      },
+      {
+        "id": "paper-2611.41846",
+        "section": "papers",
+        "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+        "url": "https://huggingface.co/papers/2611.41846",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Zekai Li, Jiayi Yu, Jinlu Zhang et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These age…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41846"
+        }
+      },
+      {
+        "id": "paper-2611.41446",
+        "section": "papers",
+        "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+        "url": "https://huggingface.co/papers/2611.41446",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Daehyeon Choi, Sangwoo Youn, Chanho Park et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representat…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41446"
+        }
+      },
+      {
+        "id": "paper-2611.41277",
+        "section": "papers",
+        "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+        "url": "https://huggingface.co/papers/2611.41277",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Anbang Wang, Jiahao Lu, Yongsen Mao et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41277"
+        }
+      },
+      {
+        "id": "paper-2611.39795",
+        "section": "papers",
+        "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2611.39795",
+        "score": 12,
+        "score_label": "12 upvotes",
+        "author": "Zhangyue Yin, Yufei Huang, Xiong Kuang et al.",
+        "published": "2026-11-28T19:00:00.000Z",
+        "snippet": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex outpu…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.39795"
+        }
+      },
+      {
+        "id": "paper-2611.41910",
+        "section": "papers",
+        "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+        "url": "https://arxiv.org/abs/2611.41910",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Chenchen Jing, Hongli Guo, Huarong Jia et al.",
+        "published": "2026-11-30T18:59:51Z",
+        "snippet": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such atta…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41908",
+        "section": "papers",
+        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+        "url": "https://arxiv.org/abs/2611.41908",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Xueyi Liu, Haozhe Cui, Xizhe Feng et al.",
+        "published": "2026-11-30T18:59:48Z",
+        "snippet": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-s…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41906",
+        "section": "papers",
+        "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+        "url": "https://arxiv.org/abs/2611.41906",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Hongyi Tao, Dingzhi Yu, Difan Zou et al.",
+        "published": "2026-11-30T18:59:37Z",
+        "snippet": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barr…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41901",
+        "section": "papers",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "url": "https://arxiv.org/abs/2611.41901",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Zisu Huang, Zicong Zhang, Jingwen Xu et al.",
+        "published": "2026-11-30T18:59:23Z",
+        "snippet": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the dat…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41894",
+        "section": "papers",
+        "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+        "url": "https://arxiv.org/abs/2611.41894",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Iris Liao, Maximilian Krahn, Emre Ulusoy et al.",
+        "published": "2026-11-30T18:55:24Z",
+        "snippet": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41893",
+        "section": "papers",
+        "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+        "url": "https://arxiv.org/abs/2611.41893",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Guy Levy, Dana Cohen-Bar, Dor Verbin et al.",
+        "published": "2026-11-30T18:55:21Z",
+        "snippet": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocati…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41888",
+        "section": "papers",
+        "title": "The Emergence of Action Spaces in Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2611.41888",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan et al.",
+        "published": "2026-11-30T18:54:08Z",
+        "snippet": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2611.41887",
+        "section": "papers",
+        "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+        "url": "https://arxiv.org/abs/2611.41887",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Dravyansh Sharma",
+        "published": "2026-11-30T18:53:45Z",
+        "snippet": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering,…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 7063,
+        "score_label": "7,063 likes · 264,829 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "section": "models",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "score": 1072,
+        "score_label": "1,072 likes · 793,413 downloads",
+        "author": "prism-ml",
+        "published": "2026-11-24T16:32:20.000Z",
+        "snippet": "text-generation · llama.cpp",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 626,
+        "score_label": "626 likes · 206 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-SulphurAI/Sulphur-3",
+        "section": "models",
+        "title": "SulphurAI/Sulphur-3",
+        "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+        "score": 1601,
+        "score_label": "1,601 likes · 1,033,077 downloads",
+        "author": "SulphurAI",
+        "published": "2026-10-31T20:31:01.000Z",
+        "snippet": "minimax-h3",
+        "extra_link": null
+      },
+      {
+        "id": "model-kandinskylab/Kandinsky-ImageSR-2.0",
+        "section": "models",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "score": 560,
+        "score_label": "560 likes · 4,002 downloads",
+        "author": "kandinskylab",
+        "published": "2026-11-24T08:51:19.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Lightricks/LTX-2.5",
+        "section": "models",
+        "title": "Lightricks/LTX-2.5",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "score": 14205,
+        "score_label": "14,205 likes · 3,075,785 downloads",
+        "author": "Lightricks",
+        "published": "2026-07-23T07:55:24.000Z",
+        "snippet": "image-to-video · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "score": 504,
+        "score_label": "504 likes · 201,798 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-11-26T13:01:01.000Z",
+        "snippet": "text-generation · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Inkling-2-Mini-GGUF",
+        "section": "models",
+        "title": "unsloth/Inkling-2-Mini-GGUF",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "score": 1846,
+        "score_label": "1,846 likes · 4,564,134 downloads",
+        "author": "unsloth",
+        "published": "2026-11-20T13:09:48.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-nvidia/Nemotron-Labs-Image-30B-A3B",
+        "section": "models",
+        "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "score": 531,
+        "score_label": "531 likes · 3,190 downloads",
+        "author": "nvidia",
+        "published": "2026-09-24T21:13:25.000Z",
+        "snippet": "text-to-image · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ibm-granite/granite-docling-v2-2b",
+        "section": "models",
+        "title": "ibm-granite/granite-docling-v2-2b",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "score": 219,
+        "score_label": "219 likes · 602 downloads",
+        "author": "ibm-granite",
+        "published": "2026-11-23T14:03:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+        "section": "newsletters",
+        "title": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+        "url": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-01T15:08:12+00:00",
+        "snippet": "In honor of Giving Tuesday, I&#8217;m going to hand this blog over to Balsa Research and my colleague Jennifer Chen for our 2026 update and fundraising letter, which I will reproduce in full here.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "section": "newsletters",
+        "title": "The Organizational AI Gap",
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "score": null,
+        "score_label": "One Useful Thing",
+        "author": "One Useful Thing",
+        "published": "2026-11-30T22:03:20+00:00",
+        "snippet": "Single-player AIs in a multiplayer world",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+        "section": "newsletters",
+        "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+        "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-30T22:02:40+00:00",
+        "snippet": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+        "section": "newsletters",
+        "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+        "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-30T18:51:36+00:00",
+        "snippet": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/canva/",
+        "section": "newsletters",
+        "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+        "url": "https://latent.space/p/canva/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-11-30T15:00:00+00:00",
+        "snippet": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+        "section": "newsletters",
+        "title": "My recent talks on the state of post-training & open models",
+        "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-11-30T14:15:28+00:00",
+        "snippet": "Some things I&#8217;ve spent a lot of time on in the last few months.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+        "section": "newsletters",
+        "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+        "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-11-30T13:32:04+00:00",
+        "snippet": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "section": "newsletters",
+        "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+        "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+        "score": null,
+        "score_label": "Import AI",
+        "author": "Import AI",
+        "published": "2026-11-30T13:31:36+00:00",
+        "snippet": "What else reaches back in time besides AI?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+        "section": "newsletters",
+        "title": "Monthly Roundup #48: November 2026",
+        "url": "https://thezvi.substack.com/p/monthly-roundup-48-november-2026",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-11-29T17:46:33+00:00",
+        "snippet": "Yes, the world of non-AI things continues, for now, to exist.",
+        "extra_link": null
+      }
+    ]
+  }
+}
