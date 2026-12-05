@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-04T02:06:29.710140+00:00",
+  "fetched_at": "2026-12-05T09:17:09.300384+00:00",
   "items": [
     {
       "id": "9128b3124739e67e",
@@ -13,11 +13,11 @@
       "investor_url": "https://startups.gallery/investors/andreessen-horowitz",
       "source_url": "https://www.pangram.com/blog/series-a",
       "logo_url": "https://framerusercontent.com/images/JHzsXUd8TubF8MBoswk93MSV6M.jpeg?width=200&height=200",
-      "logo": "static/startups/images/39a34ee80152b22664d4.jpg",
-      "description": "Pangram: An AI detector that actually works. Founded in 2023. See Pangram’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/783125bc130dc93249e4.jpg",
       "image_url": "https://framerusercontent.com/images/S9QknAqibHXX3yNTRjRsMAmsUU.jpeg?width=3000&height=2000",
-      "image_kind": "company artwork"
+      "description": "Pangram: An AI detector that actually works. Founded in 2023. See Pangram’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/39a34ee80152b22664d4.jpg"
     },
     {
       "id": "0f57337c22da2231",

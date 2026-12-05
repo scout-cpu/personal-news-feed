@@ -1,0 +1,768 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:17:05.559924+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50762585",
+        "section": "hackernews",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "score": 881,
+        "score_label": "881 points",
+        "author": "cbeuw",
+        "published": "2026-12-04T16:00:11+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50762585"
+        }
+      },
+      {
+        "id": "hn-50760520",
+        "section": "hackernews",
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "score": 597,
+        "score_label": "597 points",
+        "author": "sheep1165",
+        "published": "2026-12-04T13:35:38+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50760520"
+        }
+      },
+      {
+        "id": "hn-50768834",
+        "section": "hackernews",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "score": 555,
+        "score_label": "555 points",
+        "author": "maplet",
+        "published": "2026-12-05T00:32:42+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50768834"
+        }
+      },
+      {
+        "id": "hn-50764475",
+        "section": "hackernews",
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "score": 355,
+        "score_label": "355 points",
+        "author": "speckx",
+        "published": "2026-12-04T18:03:19+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50764475"
+        }
+      },
+      {
+        "id": "hn-50760716",
+        "section": "hackernews",
+        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "score": 260,
+        "score_label": "260 points",
+        "author": "jcolot",
+        "published": "2026-12-04T13:52:04+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50760716"
+        }
+      },
+      {
+        "id": "hn-50769342",
+        "section": "hackernews",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "score": 187,
+        "score_label": "187 points",
+        "author": "xhevahir",
+        "published": "2026-12-05T01:56:13+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50769342"
+        }
+      },
+      {
+        "id": "hn-50767519",
+        "section": "hackernews",
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "score": 181,
+        "score_label": "181 points",
+        "author": "shinryuu",
+        "published": "2026-12-04T22:01:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50767519"
+        }
+      },
+      {
+        "id": "hn-50765708",
+        "section": "hackernews",
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "score": 119,
+        "score_label": "119 points",
+        "author": "cyril-crutches",
+        "published": "2026-12-04T19:33:25+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50765708"
+        }
+      },
+      {
+        "id": "hn-50769052",
+        "section": "hackernews",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "score": 103,
+        "score_label": "103 points",
+        "author": "lukaspetersson",
+        "published": "2026-12-05T01:02:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50769052"
+        }
+      },
+      {
+        "id": "hn-50769076",
+        "section": "hackernews",
+        "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "score": 97,
+        "score_label": "97 points",
+        "author": "acossta",
+        "published": "2026-12-05T01:08:51+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50769076"
+        }
+      },
+      {
+        "id": "hn-50760079",
+        "section": "hackernews",
+        "title": "Ask HN: What non-AI products are you working on?",
+        "url": "https://news.ycombinator.com/item?id=50760079",
+        "score": 74,
+        "score_label": "74 points",
+        "author": "simonkk",
+        "published": "2026-12-04T12:52:27+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50760079"
+        }
+      },
+      {
+        "id": "hn-50765531",
+        "section": "hackernews",
+        "title": "Who is accountable for the acts of AI systems?",
+        "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+        "score": 52,
+        "score_label": "52 points",
+        "author": "nadis",
+        "published": "2026-12-04T19:20:57+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50765531"
+        }
+      },
+      {
+        "id": "hn-50765013",
+        "section": "hackernews",
+        "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+        "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "score": 50,
+        "score_label": "50 points",
+        "author": "zzzeek",
+        "published": "2026-12-04T18:44:07+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50765013"
+        }
+      },
+      {
+        "id": "hn-50763235",
+        "section": "hackernews",
+        "title": "AI Victory Conditions",
+        "url": "https://cottageindustry.ai/p/victory-conditions",
+        "score": 34,
+        "score_label": "34 points",
+        "author": "kevinmannix",
+        "published": "2026-12-04T16:42:32+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50763235"
+        }
+      },
+      {
+        "id": "hn-50766754",
+        "section": "hackernews",
+        "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "url": "https://offlaneai.com/",
+        "score": 33,
+        "score_label": "33 points",
+        "author": "MykhailoSailor",
+        "published": "2026-12-04T20:58:12+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50766754"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.06322",
+        "section": "papers",
+        "title": "Agentic Geometric Perception",
+        "url": "https://huggingface.co/papers/2612.06322",
+        "score": 72,
+        "score_label": "72 upvotes",
+        "author": "Seokju Cho, Chan Hee Song, Abhishek Badki et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06322"
+        }
+      },
+      {
+        "id": "paper-2612.05524",
+        "section": "papers",
+        "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+        "url": "https://huggingface.co/papers/2612.05524",
+        "score": 45,
+        "score_label": "45 upvotes",
+        "author": "Yuchao Gu, Guian Fang, Yiren Song et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlo…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05524"
+        }
+      },
+      {
+        "id": "paper-2612.05163",
+        "section": "papers",
+        "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+        "url": "https://huggingface.co/papers/2612.05163",
+        "score": 38,
+        "score_label": "38 upvotes",
+        "author": "Zhe Hu, Rui Jiang, Ying Chen et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05163"
+        }
+      },
+      {
+        "id": "paper-2612.06137",
+        "section": "papers",
+        "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+        "url": "https://huggingface.co/papers/2612.06137",
+        "score": 32,
+        "score_label": "32 upvotes",
+        "author": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false al…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06137"
+        }
+      },
+      {
+        "id": "paper-2612.06310",
+        "section": "papers",
+        "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+        "url": "https://huggingface.co/papers/2612.06310",
+        "score": 28,
+        "score_label": "28 upvotes",
+        "author": "Hao Phung, Matan Levy, Kfir Aberman et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06310"
+        }
+      },
+      {
+        "id": "paper-2611.40817",
+        "section": "papers",
+        "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2611.40817",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Qize Yu, Hanzhen Zhang, Yue Chen et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.40817"
+        }
+      },
+      {
+        "id": "paper-2612.05986",
+        "section": "papers",
+        "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+        "url": "https://huggingface.co/papers/2612.05986",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Fan Jiang, Zhaoxu Sun, Mengchao Wang et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05986"
+        }
+      },
+      {
+        "id": "paper-2612.05210",
+        "section": "papers",
+        "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+        "url": "https://huggingface.co/papers/2612.05210",
+        "score": 17,
+        "score_label": "17 upvotes",
+        "author": "Yuye Li, Liulei Li, Ruoyu Qi et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05210"
+        }
+      },
+      {
+        "id": "paper-2612.05233",
+        "section": "papers",
+        "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+        "url": "https://huggingface.co/papers/2612.05233",
+        "score": 16,
+        "score_label": "16 upvotes",
+        "author": "Marco Garosi, Niccolò Biondi, Tatiana Tommasi et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05233"
+        }
+      },
+      {
+        "id": "paper-2612.05501",
+        "section": "papers",
+        "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+        "url": "https://huggingface.co/papers/2612.05501",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Merav Keidar, Tzofi Klinghoffer, Tomer Borreda et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive ra…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05501"
+        }
+      },
+      {
+        "id": "paper-2611.41408",
+        "section": "papers",
+        "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+        "url": "https://huggingface.co/papers/2611.41408",
+        "score": 12,
+        "score_label": "12 upvotes",
+        "author": "Xuanming Shang, Yuhang Han, Yan Shu et al.",
+        "published": "2026-11-29T19:00:00.000Z",
+        "snippet": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.41408"
+        }
+      },
+      {
+        "id": "paper-2612.02332",
+        "section": "papers",
+        "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+        "url": "https://huggingface.co/papers/2612.02332",
+        "score": 12,
+        "score_label": "12 upvotes",
+        "author": "Weihao Tan, Zhiyuan Hu, Bairen Yi et al.",
+        "published": "2026-11-30T19:00:00.000Z",
+        "snippet": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, L…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02332"
+        }
+      },
+      {
+        "id": "paper-2612.06321",
+        "section": "papers",
+        "title": "Linear? Representation? Hypothesis?",
+        "url": "https://arxiv.org/abs/2612.06321",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Benjamin Heinzerling, Kentaro Inui",
+        "published": "2026-12-03T18:59:56Z",
+        "snippet": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work,…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06319",
+        "section": "papers",
+        "title": "Learning to Learn Experiential Knowledge",
+        "url": "https://arxiv.org/abs/2612.06319",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Tong Chen, Teng Xiao, Mohan Cao et al.",
+        "published": "2026-12-03T18:59:55Z",
+        "snippet": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form t…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06312",
+        "section": "papers",
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "url": "https://arxiv.org/abs/2612.06312",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
+        "published": "2026-12-03T18:59:23Z",
+        "snippet": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typic…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06311",
+        "section": "papers",
+        "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+        "url": "https://arxiv.org/abs/2612.06311",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ruchit Rawal, Menglin Jia, Kaiyu Yue et al.",
+        "published": "2026-12-03T18:59:22Z",
+        "snippet": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diff…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06308",
+        "section": "papers",
+        "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+        "url": "https://arxiv.org/abs/2612.06308",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald",
+        "published": "2026-12-03T18:59:09Z",
+        "snippet": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships amon…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06309",
+        "section": "papers",
+        "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+        "url": "https://arxiv.org/abs/2612.06309",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ryo Sakai, Kohei Suzuki",
+        "published": "2026-12-03T18:59:09Z",
+        "snippet": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06305",
+        "section": "papers",
+        "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+        "url": "https://arxiv.org/abs/2612.06305",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ryo Sakai, Yu Yamashiro",
+        "published": "2026-12-03T18:59:02Z",
+        "snippet": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdet…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.06304",
+        "section": "papers",
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "url": "https://arxiv.org/abs/2612.06304",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Florent Chiaroni, Ola Ahmad",
+        "published": "2026-12-03T18:59:00Z",
+        "snippet": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particular…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 4614,
+        "score_label": "4,614 likes · 33,535 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 2279,
+        "score_label": "2,279 likes · 17,772 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 1845,
+        "score_label": "1,845 likes · 23,118 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 1544,
+        "score_label": "1,544 likes · 3,578,373 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 3983,
+        "score_label": "3,983 likes · 326,255 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "section": "models",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "score": 1250,
+        "score_label": "1,250 likes · 1,053,547 downloads",
+        "author": "prism-ml",
+        "published": "2026-11-24T16:32:20.000Z",
+        "snippet": "text-generation · llama.cpp",
+        "extra_link": null
+      },
+      {
+        "id": "model-kandinskylab/Kandinsky-ImageSR-2.0",
+        "section": "models",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "score": 729,
+        "score_label": "729 likes · 8,980 downloads",
+        "author": "kandinskylab",
+        "published": "2026-11-24T08:51:19.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ibm-granite/granite-docling-v2-2b",
+        "section": "models",
+        "title": "ibm-granite/granite-docling-v2-2b",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "score": 517,
+        "score_label": "517 likes · 9,540 downloads",
+        "author": "ibm-granite",
+        "published": "2026-11-23T14:03:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-google/cellgemma-e4b",
+        "section": "models",
+        "title": "google/cellgemma-e4b",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "score": 529,
+        "score_label": "529 likes · 11,348 downloads",
+        "author": "google",
+        "published": "2026-09-27T03:08:55.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B-FP8",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B-FP8",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+        "score": 457,
+        "score_label": "457 likes · 18,379 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:46:44.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "section": "newsletters",
+        "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-05T02:53:58+00:00",
+        "snippet": "December 4, 2026 — Is this loss?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "section": "newsletters",
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+        "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T19:48:56+00:00",
+        "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "section": "newsletters",
+        "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T18:24:42+00:00",
+        "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the retur…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/being-against-handoverism",
+        "section": "newsletters",
+        "title": "Being Against Handoverism",
+        "url": "https://thezvi.substack.com/p/being-against-handoverism",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-04T13:41:06+00:00",
+        "snippet": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to &#8216;our AIs take over the world, except, you know, for the right reasons, and it&#8217;s good&#8217;?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "section": "newsletters",
+        "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T04:47:10+00:00",
+        "snippet": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+        "section": "newsletters",
+        "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+        "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T04:16:07+00:00",
+        "snippet": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/ai-197-beware-the-handover",
+        "section": "newsletters",
+        "title": "AI #197: Beware the Handover",
+        "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-03T15:29:32+00:00",
+        "snippet": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "section": "newsletters",
+        "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+        "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-03T06:03:43+00:00",
+        "snippet": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+        "section": "newsletters",
+        "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+        "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-03T02:15:24+00:00",
+        "snippet": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+        "section": "newsletters",
+        "title": "On Dario’s Second Pacing the Frontier Essay",
+        "url": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-02T20:18:08+00:00",
+        "snippet": "What does it mean to pace the frontier? What concrete steps must be taken?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+        "section": "newsletters",
+        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-02T19:56:47+00:00",
+        "snippet": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+        "extra_link": null
+      }
+    ]
+  }
+}
