@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:59:51.527147+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50775641",
+        "section": "hackernews",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 1088,
+        "score_label": "1088 points",
+        "author": "aghuang",
+        "published": "2026-12-05T17:22:31+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        }
+      },
+      {
+        "id": "hn-50774578",
+        "section": "hackernews",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "score": 404,
+        "score_label": "404 points",
+        "author": "doener",
+        "published": "2026-12-05T15:38:36+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50774578"
+        }
+      },
+      {
+        "id": "hn-50777628",
+        "section": "hackernews",
+        "title": "Anthropic is not living up to its ideals",
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+        "score": 349,
+        "score_label": "349 points",
+        "author": "eatitraw",
+        "published": "2026-12-05T20:43:01+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50777628"
+        }
+      },
+      {
+        "id": "hn-50779419",
+        "section": "hackernews",
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 299,
+        "score_label": "299 points",
+        "author": "tosh",
+        "published": "2026-12-06T00:06:28+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50779419"
+        }
+      },
+      {
+        "id": "hn-50777949",
+        "section": "hackernews",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "score": 181,
+        "score_label": "181 points",
+        "author": "gnabgib",
+        "published": "2026-12-05T21:20:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50777949"
+        }
+      },
+      {
+        "id": "hn-50778976",
+        "section": "hackernews",
+        "title": "I gave Claude a $100 drone and some instructions",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "score": 178,
+        "score_label": "178 points",
+        "author": "oleksg",
+        "published": "2026-12-05T23:13:03+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50778976"
+        }
+      },
+      {
+        "id": "hn-50773686",
+        "section": "hackernews",
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+        "score": 156,
+        "score_label": "156 points",
+        "author": "mgh2",
+        "published": "2026-12-05T14:04:26+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50773686"
+        }
+      },
+      {
+        "id": "hn-50773867",
+        "section": "hackernews",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "score": 140,
+        "score_label": "140 points",
+        "author": "rbanffy",
+        "published": "2026-12-05T14:23:49+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50773867"
+        }
+      },
+      {
+        "id": "hn-50773105",
+        "section": "hackernews",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
+        "score": 127,
+        "score_label": "127 points",
+        "author": "tosh",
+        "published": "2026-12-05T13:06:08+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50773105"
+        }
+      },
+      {
+        "id": "hn-50773386",
+        "section": "hackernews",
+        "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+        "url": "https://kidger.site/thoughts/just-know-stuff/",
+        "score": 102,
+        "score_label": "102 points",
+        "author": "learner_yearner",
+        "published": "2026-12-05T13:36:57+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50773386"
+        }
+      },
+      {
+        "id": "hn-50775658",
+        "section": "hackernews",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "score": 90,
+        "score_label": "90 points",
+        "author": "robbiet480",
+        "published": "2026-12-05T17:24:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50775658"
+        }
+      },
+      {
+        "id": "hn-50774533",
+        "section": "hackernews",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "score": 81,
+        "score_label": "81 points",
+        "author": "ClearwayLaw",
+        "published": "2026-12-05T15:34:07+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50774533"
+        }
+      },
+      {
+        "id": "hn-50779417",
+        "section": "hackernews",
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "url": "https://ghollbeck.github.io/claude-coke-blog/",
+        "score": 69,
+        "score_label": "69 points",
+        "author": "flawn",
+        "published": "2026-12-06T00:06:27+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50779417"
+        }
+      },
+      {
+        "id": "hn-50780294",
+        "section": "hackernews",
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "score": 63,
+        "score_label": "63 points",
+        "author": "tomrod",
+        "published": "2026-12-06T02:30:00+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50780294"
+        }
+      },
+      {
+        "id": "hn-50775498",
+        "section": "hackernews",
+        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+        "score": 57,
+        "score_label": "57 points",
+        "author": "sdko",
+        "published": "2026-12-05T17:04:27+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50775498"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.05810",
+        "section": "papers",
+        "title": "Probabilistic Transformers for Generative Models",
+        "url": "https://huggingface.co/papers/2612.05810",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Hyunsoo Lee, Jihwan Kim, Sanghyeok Chu et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05810"
+        }
+      },
+      {
+        "id": "paper-2611.38866",
+        "section": "papers",
+        "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+        "url": "https://huggingface.co/papers/2611.38866",
+        "score": 13,
+        "score_label": "13 upvotes",
+        "author": "Geewook Kim",
+        "published": "2026-11-27T19:00:00.000Z",
+        "snippet": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.38866"
+        }
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 5411,
+        "score_label": "5,411 likes · 63,617 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 2413,
+        "score_label": "2,413 likes · 20,274 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 1907,
+        "score_label": "1,907 likes · 7,423,061 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 2373,
+        "score_label": "2,373 likes · 24,016 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "section": "models",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "score": 1311,
+        "score_label": "1,311 likes · 1,100,607 downloads",
+        "author": "prism-ml",
+        "published": "2026-11-24T16:32:20.000Z",
+        "snippet": "text-generation · llama.cpp",
+        "extra_link": null
+      },
+      {
+        "id": "model-ibm-granite/granite-docling-v2-2b",
+        "section": "models",
+        "title": "ibm-granite/granite-docling-v2-2b",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+        "score": 580,
+        "score_label": "580 likes · 10,472 downloads",
+        "author": "ibm-granite",
+        "published": "2026-11-23T14:03:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 808,
+        "score_label": "808 likes · 472,538 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-google/cellgemma-e4b",
+        "section": "models",
+        "title": "google/cellgemma-e4b",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "score": 602,
+        "score_label": "602 likes · 12,619 downloads",
+        "author": "google",
+        "published": "2026-09-27T03:08:55.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-kandinskylab/Kandinsky-ImageSR-2.0",
+        "section": "models",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "score": 801,
+        "score_label": "801 likes · 9,381 downloads",
+        "author": "kandinskylab",
+        "published": "2026-11-24T08:51:19.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 4525,
+        "score_label": "4,525 likes · 335,645 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+        "section": "newsletters",
+        "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+        "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-06T05:37:01+00:00",
+        "snippet": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+        "section": "newsletters",
+        "title": "AI Makes Breakthroughs in Cryptography",
+        "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-05T13:05:19+00:00",
+        "snippet": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "section": "newsletters",
+        "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-05T02:53:58+00:00",
+        "snippet": "December 4, 2026 — Is this loss?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "section": "newsletters",
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+        "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T19:48:56+00:00",
+        "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "section": "newsletters",
+        "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T18:24:42+00:00",
+        "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the retur…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/being-against-handoverism",
+        "section": "newsletters",
+        "title": "Being Against Handoverism",
+        "url": "https://thezvi.substack.com/p/being-against-handoverism",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-04T13:41:06+00:00",
+        "snippet": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to &#8216;our AIs take over the world, except, you know, for the right reasons, and it&#8217;s good&#8217;?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "section": "newsletters",
+        "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T04:47:10+00:00",
+        "snippet": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+        "section": "newsletters",
+        "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+        "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T04:16:07+00:00",
+        "snippet": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/ai-197-beware-the-handover",
+        "section": "newsletters",
+        "title": "AI #197: Beware the Handover",
+        "url": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-03T15:29:32+00:00",
+        "snippet": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
+        "extra_link": null
+      }
+    ]
+  }
+}
