@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:59:32.520121+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50783703",
+        "section": "hackernews",
+        "title": "LLM UI smells and how to avoid them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 954,
+        "score_label": "954 points",
+        "author": "supermatt",
+        "published": "2026-12-06T13:36:11+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50783703"
+        }
+      },
+      {
+        "id": "hn-50784883",
+        "section": "hackernews",
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "score": 910,
+        "score_label": "910 points",
+        "author": "iamjs",
+        "published": "2026-12-06T16:04:41+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50784883"
+        }
+      },
+      {
+        "id": "hn-50788769",
+        "section": "hackernews",
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "url": "https://twitter.com/game00dev/status/2129709935953076495",
+        "score": 414,
+        "score_label": "414 points",
+        "author": "bennydog224",
+        "published": "2026-12-06T22:53:09+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50788769"
+        }
+      },
+      {
+        "id": "hn-50784182",
+        "section": "hackernews",
+        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "score": 348,
+        "score_label": "348 points",
+        "author": "Noaidi",
+        "published": "2026-12-06T14:46:23+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50784182"
+        }
+      },
+      {
+        "id": "hn-50787397",
+        "section": "hackernews",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "score": 324,
+        "score_label": "324 points",
+        "author": "m-hodges",
+        "published": "2026-12-06T20:29:13+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50787397"
+        }
+      },
+      {
+        "id": "hn-50787125",
+        "section": "hackernews",
+        "title": "Learnings from running an LLM honeypot network",
+        "url": "https://vectoral.com/blog/llm-honeypot-network",
+        "score": 104,
+        "score_label": "104 points",
+        "author": "konnora",
+        "published": "2026-12-06T20:02:17+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50787125"
+        }
+      },
+      {
+        "id": "hn-50787683",
+        "section": "hackernews",
+        "title": "StudyBolt – Every AI study tool combined into one platform",
+        "url": "https://studybolt.ai/",
+        "score": 102,
+        "score_label": "102 points",
+        "author": "AviannaPetty",
+        "published": "2026-12-06T20:59:31+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50787683"
+        }
+      },
+      {
+        "id": "hn-50785466",
+        "section": "hackernews",
+        "title": "Mid-conversation system instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "score": 95,
+        "score_label": "95 points",
+        "author": "gmays",
+        "published": "2026-12-06T17:08:35+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50785466"
+        }
+      },
+      {
+        "id": "hn-50790538",
+        "section": "hackernews",
+        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+        "score": 94,
+        "score_label": "94 points",
+        "author": "reasonableklout",
+        "published": "2026-12-07T03:10:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50790538"
+        }
+      },
+      {
+        "id": "hn-50785564",
+        "section": "hackernews",
+        "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+        "url": "https://opsh.dev/",
+        "score": 31,
+        "score_label": "31 points",
+        "author": "6bR35",
+        "published": "2026-12-06T17:20:26+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50785564"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.04464",
+        "section": "papers",
+        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+        "url": "https://huggingface.co/papers/2612.04464",
+        "score": 64,
+        "score_label": "64 upvotes",
+        "author": "Yingpeng Ma, Yifei Leng, Yixin Huang et al.",
+        "published": "2026-12-01T19:00:00.000Z",
+        "snippet": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues un…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.04464"
+        }
+      },
+      {
+        "id": "paper-2612.07395",
+        "section": "papers",
+        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "url": "https://huggingface.co/papers/2612.07395",
+        "score": 35,
+        "score_label": "35 upvotes",
+        "author": "Xunhao Lai, Vito Zhang, Yufeng Yang et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-uni…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07395"
+        }
+      },
+      {
+        "id": "paper-2612.07890",
+        "section": "papers",
+        "title": "CodeV: Taming Video Generation via Agentic Coding",
+        "url": "https://huggingface.co/papers/2612.07890",
+        "score": 32,
+        "score_label": "32 upvotes",
+        "author": "Longbin Ji, Wenxue Li, Kaifei Wang et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints,…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07890"
+        }
+      },
+      {
+        "id": "paper-2611.35062",
+        "section": "papers",
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "url": "https://huggingface.co/papers/2611.35062",
+        "score": 27,
+        "score_label": "27 upvotes",
+        "author": "Zoooo Team, Zeyu Zhang, Xianghao Kong et al.",
+        "published": "2026-11-24T19:00:00.000Z",
+        "snippet": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influe…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.35062"
+        }
+      },
+      {
+        "id": "paper-2612.07628",
+        "section": "papers",
+        "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+        "url": "https://huggingface.co/papers/2612.07628",
+        "score": 25,
+        "score_label": "25 upvotes",
+        "author": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emeral…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07628"
+        }
+      },
+      {
+        "id": "paper-2612.03822",
+        "section": "papers",
+        "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+        "url": "https://huggingface.co/papers/2612.03822",
+        "score": 24,
+        "score_label": "24 upvotes",
+        "author": "Dongge Yu, Yuran Wang, Bohan Zeng et al.",
+        "published": "2026-12-01T19:00:00.000Z",
+        "snippet": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and lar…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.03822"
+        }
+      },
+      {
+        "id": "paper-2612.05000",
+        "section": "papers",
+        "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+        "url": "https://huggingface.co/papers/2612.05000",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Guangyuan Li, Shuolin Xu, Xiaoda Yang et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between refe…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05000"
+        }
+      },
+      {
+        "id": "paper-2612.05284",
+        "section": "papers",
+        "title": "Robots Should Not Start Over",
+        "url": "https://huggingface.co/papers/2612.05284",
+        "score": 16,
+        "score_label": "16 upvotes",
+        "author": "Zeyu Lou, Yanhong Zeng, Shaohan Yu et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05284"
+        }
+      },
+      {
+        "id": "paper-2612.06392",
+        "section": "papers",
+        "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+        "url": "https://huggingface.co/papers/2612.06392",
+        "score": 15,
+        "score_label": "15 upvotes",
+        "author": "Chengqi Duan, Zhekai Chen, Donglei Yu et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. Ho…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06392"
+        }
+      },
+      {
+        "id": "paper-2612.07271",
+        "section": "papers",
+        "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+        "url": "https://huggingface.co/papers/2612.07271",
+        "score": 15,
+        "score_label": "15 upvotes",
+        "author": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes s…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07271"
+        }
+      },
+      {
+        "id": "paper-2611.38624",
+        "section": "papers",
+        "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+        "url": "https://huggingface.co/papers/2611.38624",
+        "score": 14,
+        "score_label": "14 upvotes",
+        "author": "Leo Fung, Jamie, Jack Yu et al.",
+        "published": "2026-11-27T19:00:00.000Z",
+        "snippet": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.38624"
+        }
+      },
+      {
+        "id": "paper-2612.07984",
+        "section": "papers",
+        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+        "url": "https://arxiv.org/abs/2612.07984",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "George Stoica, Yashas Samaga, Ali Farhadi et al.",
+        "published": "2026-12-04T18:59:56Z",
+        "snippet": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metr…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07980",
+        "section": "papers",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "url": "https://arxiv.org/abs/2612.07980",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jaden Park, Yiqun Mei, Yong Jae Lee et al.",
+        "published": "2026-12-04T18:59:39Z",
+        "snippet": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bi…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07950",
+        "section": "papers",
+        "title": "Manifold-Weighted Neural Networks",
+        "url": "https://arxiv.org/abs/2612.07950",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Junyu Ren, Lek-Heng Lim",
+        "published": "2026-12-04T18:44:29Z",
+        "snippet": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embed…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07943",
+        "section": "papers",
+        "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+        "url": "https://arxiv.org/abs/2612.07943",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al.",
+        "published": "2026-12-04T18:41:24Z",
+        "snippet": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accesse…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07929",
+        "section": "papers",
+        "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+        "url": "https://arxiv.org/abs/2612.07929",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jinrui Fang, Mingke Tian, Zijie Liu et al.",
+        "published": "2026-12-04T18:32:25Z",
+        "snippet": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, wh…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07926",
+        "section": "papers",
+        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "url": "https://arxiv.org/abs/2612.07926",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell et al.",
+        "published": "2026-12-04T18:31:24Z",
+        "snippet": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per pro…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07921",
+        "section": "papers",
+        "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+        "url": "https://arxiv.org/abs/2612.07921",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Amartya Hatua",
+        "published": "2026-12-04T18:24:57Z",
+        "snippet": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test w…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.07908",
+        "section": "papers",
+        "title": "AI Agents Can Self-Govern",
+        "url": "https://arxiv.org/abs/2612.07908",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Davide Paglieri, Dmitry Nikulin, Michael Dennis et al.",
+        "published": "2026-12-04T18:11:45Z",
+        "snippet": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used i…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 6072,
+        "score_label": "6,072 likes · 102,783 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 2584,
+        "score_label": "2,584 likes · 22,534 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 2241,
+        "score_label": "2,241 likes · 11,246,009 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 2601,
+        "score_label": "2,601 likes · 25,432 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 1231,
+        "score_label": "1,231 likes · 1,876,298 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 4036,
+        "score_label": "4,036 likes · 350,195 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 683,
+        "score_label": "683 likes · 0 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "text-generation · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-google/cellgemma-e4b",
+        "section": "models",
+        "title": "google/cellgemma-e4b",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "score": 673,
+        "score_label": "673 likes · 14,517 downloads",
+        "author": "google",
+        "published": "2026-09-27T03:08:55.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B-FP8",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B-FP8",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+        "score": 608,
+        "score_label": "608 likes · 62,978 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:46:44.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-google/medgemma-2-26B-A4B-it",
+        "section": "models",
+        "title": "google/medgemma-2-26B-A4B-it",
+        "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+        "score": 515,
+        "score_label": "515 likes · 5,446 downloads",
+        "author": "google",
+        "published": "2026-12-01T10:30:53.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/aisys/",
+        "section": "newsletters",
+        "title": "The Case for AI Systems Engineering",
+        "url": "https://latent.space/p/aisys/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-06T21:52:58+00:00",
+        "snippet": "A systems thinking approach to AI Engineering",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+        "section": "newsletters",
+        "title": "Congress Roasts Jensen Huang",
+        "url": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-06T16:53:15+00:00",
+        "snippet": "Jensen Huang was never going to have a good time testifying before Congress.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "section": "newsletters",
+        "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-06T05:37:01+00:00",
+        "snippet": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good pape…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+        "section": "newsletters",
+        "title": "AI Makes Breakthroughs in Cryptography",
+        "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-05T13:05:19+00:00",
+        "snippet": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "section": "newsletters",
+        "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-05T02:53:58+00:00",
+        "snippet": "December 4, 2026 — Is this loss?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "section": "newsletters",
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+        "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T19:48:56+00:00",
+        "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "section": "newsletters",
+        "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+        "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-04T18:24:42+00:00",
+        "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the retur…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/being-against-handoverism",
+        "section": "newsletters",
+        "title": "Being Against Handoverism",
+        "url": "https://thezvi.substack.com/p/being-against-handoverism",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-04T13:41:06+00:00",
+        "snippet": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to &#8216;our AIs take over the world, except, you know, for the right reasons, and it&#8217;s good&#8217;?",
+        "extra_link": null
+      }
+    ]
+  }
+}
