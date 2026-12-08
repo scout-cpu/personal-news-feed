@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:56:32.543771+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50796504",
+        "section": "hackernews",
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "score": 386,
+        "score_label": "386 points",
+        "author": "nonethewiser",
+        "published": "2026-12-07T15:39:06+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50796504"
+        }
+      },
+      {
+        "id": "hn-50803387",
+        "section": "hackernews",
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "score": 132,
+        "score_label": "132 points",
+        "author": "lnyan",
+        "published": "2026-12-08T02:03:23+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50803387"
+        }
+      },
+      {
+        "id": "hn-50798847",
+        "section": "hackernews",
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "score": 117,
+        "score_label": "117 points",
+        "author": "cdrnsf",
+        "published": "2026-12-07T18:47:02+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50798847"
+        }
+      },
+      {
+        "id": "hn-50802529",
+        "section": "hackernews",
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "url": "https://ai-circular-economy.com/",
+        "score": 55,
+        "score_label": "55 points",
+        "author": "gmays",
+        "published": "2026-12-08T00:08:07+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50802529"
+        }
+      },
+      {
+        "id": "hn-50802246",
+        "section": "hackernews",
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "score": 42,
+        "score_label": "42 points",
+        "author": "Skyfall106",
+        "published": "2026-12-07T23:38:36+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50802246"
+        }
+      },
+      {
+        "id": "hn-50801291",
+        "section": "hackernews",
+        "title": "Is Amazon's writing culture collapsing because of AI?",
+        "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+        "score": 40,
+        "score_label": "40 points",
+        "author": "binwang",
+        "published": "2026-12-07T22:04:30+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50801291"
+        }
+      },
+      {
+        "id": "hn-50795511",
+        "section": "hackernews",
+        "title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+        "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+        "score": 32,
+        "score_label": "32 points",
+        "author": "eddfreitas",
+        "published": "2026-12-07T14:17:32+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50795511"
+        }
+      },
+      {
+        "id": "hn-50795781",
+        "section": "hackernews",
+        "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+        "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+        "score": 30,
+        "score_label": "30 points",
+        "author": "golfer",
+        "published": "2026-12-07T14:40:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50795781"
+        }
+      },
+      {
+        "id": "hn-50799329",
+        "section": "hackernews",
+        "title": "Privacy Violations in LLMs",
+        "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+        "score": 24,
+        "score_label": "24 points",
+        "author": "coryalthoff",
+        "published": "2026-12-07T19:26:32+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50799329"
+        }
+      },
+      {
+        "id": "hn-50799648",
+        "section": "hackernews",
+        "title": "Amodei walks back AI Pacing",
+        "url": "https://twitter.com/DarioAmodei/status/2129780817027379486",
+        "score": 21,
+        "score_label": "21 points",
+        "author": "ninjagoo",
+        "published": "2026-12-07T19:48:31+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50799648"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.05429",
+        "section": "papers",
+        "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+        "url": "https://huggingface.co/papers/2612.05429",
+        "score": 144,
+        "score_label": "144 upvotes",
+        "author": "Jintao Zhang, Kai Jiang, Jintao Chen et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avata…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05429"
+        }
+      },
+      {
+        "id": "paper-2612.11222",
+        "section": "papers",
+        "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+        "url": "https://huggingface.co/papers/2612.11222",
+        "score": 91,
+        "score_label": "91 upvotes",
+        "author": "Hyunwook Choi, Jungho Lee, Hyunsung Kim et al.",
+        "published": "2026-12-06T19:00:00.000Z",
+        "snippet": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11222"
+        }
+      },
+      {
+        "id": "paper-2612.05701",
+        "section": "papers",
+        "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+        "url": "https://huggingface.co/papers/2612.05701",
+        "score": 91,
+        "score_label": "91 upvotes",
+        "author": "Shiyu Huang, Junjie He, Lianrui Fan et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the lea…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05701"
+        }
+      },
+      {
+        "id": "paper-2612.10935",
+        "section": "papers",
+        "title": "ManyUp: Multi-View Any Feature Upsampling",
+        "url": "https://huggingface.co/papers/2612.10935",
+        "score": 38,
+        "score_label": "38 upvotes",
+        "author": "Hyeonseo Yu, Hyunah Ko, Mungyeom Kim et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patc…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10935"
+        }
+      },
+      {
+        "id": "paper-2612.11007",
+        "section": "papers",
+        "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+        "url": "https://huggingface.co/papers/2612.11007",
+        "score": 30,
+        "score_label": "30 upvotes",
+        "author": "Yichen Liu, Guodong Lv, Yintianrun Zhang et al.",
+        "published": "2026-12-06T19:00:00.000Z",
+        "snippet": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.11007"
+        }
+      },
+      {
+        "id": "paper-2612.07585",
+        "section": "papers",
+        "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+        "url": "https://huggingface.co/papers/2612.07585",
+        "score": 29,
+        "score_label": "29 upvotes",
+        "author": "Yuchen Xie, Weijie Wang, Zihui Gao et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07585"
+        }
+      },
+      {
+        "id": "paper-2612.02290",
+        "section": "papers",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "url": "https://huggingface.co/papers/2612.02290",
+        "score": 27,
+        "score_label": "27 upvotes",
+        "author": "Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov et al.",
+        "published": "2026-12-06T19:00:00.000Z",
+        "snippet": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic ev…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.02290"
+        }
+      },
+      {
+        "id": "paper-2612.08340",
+        "section": "papers",
+        "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+        "url": "https://huggingface.co/papers/2612.08340",
+        "score": 24,
+        "score_label": "24 upvotes",
+        "author": "Haolin Chen, Frank Wang, Leon Qi et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whe…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.08340"
+        }
+      },
+      {
+        "id": "paper-2612.06732",
+        "section": "papers",
+        "title": "Unified Continuous Diffusion for Multimodal Modeling",
+        "url": "https://huggingface.co/papers/2612.06732",
+        "score": 23,
+        "score_label": "23 upvotes",
+        "author": "Jiho Park, Sanghyun Lee, Junwan Kim et al.",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives th…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.06732"
+        }
+      },
+      {
+        "id": "paper-2612.10531",
+        "section": "papers",
+        "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+        "url": "https://huggingface.co/papers/2612.10531",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Ruoliu Yang, Baiang Li, Xin Lin et al.",
+        "published": "2026-12-06T19:00:00.000Z",
+        "snippet": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A1…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.10531"
+        }
+      },
+      {
+        "id": "paper-2612.07983",
+        "section": "papers",
+        "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+        "url": "https://huggingface.co/papers/2612.07983",
+        "score": 18,
+        "score_label": "18 upvotes",
+        "author": "Jaehyeok Kim, Dan Xu",
+        "published": "2026-12-03T19:00:00.000Z",
+        "snippet": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibili…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.07983"
+        }
+      },
+      {
+        "id": "paper-2612.05684",
+        "section": "papers",
+        "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+        "url": "https://huggingface.co/papers/2612.05684",
+        "score": 16,
+        "score_label": "16 upvotes",
+        "author": "Haojin He, Hao Tan, Zichang Tan et al.",
+        "published": "2026-12-02T19:00:00.000Z",
+        "snippet": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, processing the full token…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.05684"
+        }
+      },
+      {
+        "id": "paper-2612.11716",
+        "section": "papers",
+        "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+        "url": "https://arxiv.org/abs/2612.11716",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.",
+        "published": "2026-12-07T18:59:56Z",
+        "snippet": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11717",
+        "section": "papers",
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "url": "https://arxiv.org/abs/2612.11717",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yujie Guo, Lingteng Qiu, Yihui Yang et al.",
+        "published": "2026-12-07T18:59:56Z",
+        "snippet": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly recons…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11711",
+        "section": "papers",
+        "title": "Action Decision Models for Computer Use",
+        "url": "https://arxiv.org/abs/2612.11711",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Zixian Ma, Piotr Teterwak, David An et al.",
+        "published": "2026-12-07T18:59:22Z",
+        "snippet": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11710",
+        "section": "papers",
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "url": "https://arxiv.org/abs/2612.11710",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
+        "published": "2026-12-07T18:59:22Z",
+        "snippet": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and vis…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11704",
+        "section": "papers",
+        "title": "Data-Aware Inductive Miner (Extended Version)",
+        "url": "https://arxiv.org/abs/2612.11704",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Margarida Ferreira, Inês Lynce, Ruben Martins et al.",
+        "published": "2026-12-07T18:58:19Z",
+        "snippet": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11691",
+        "section": "papers",
+        "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+        "url": "https://arxiv.org/abs/2612.11691",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
+        "published": "2026-12-07T18:54:29Z",
+        "snippet": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owne…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11688",
+        "section": "papers",
+        "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+        "url": "https://arxiv.org/abs/2612.11688",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Arjun Rao, Nishant Gopinath",
+        "published": "2026-12-07T18:54:03Z",
+        "snippet": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.11687",
+        "section": "papers",
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "url": "https://arxiv.org/abs/2612.11687",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+        "published": "2026-12-07T18:53:35Z",
+        "snippet": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 6675,
+        "score_label": "6,675 likes · 133,411 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 2550,
+        "score_label": "2,550 likes · 14,430,809 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 2664,
+        "score_label": "2,664 likes · 27,306 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 2740,
+        "score_label": "2,740 likes · 28,491 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 1511,
+        "score_label": "1,511 likes · 3,389,710 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 904,
+        "score_label": "904 likes · 491,350 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-thinkingmachines/Inkling-2-Mini",
+        "section": "models",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "score": 4065,
+        "score_label": "4,065 likes · 368,402 downloads",
+        "author": "thinkingmachines",
+        "published": "2026-11-17T00:26:57.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-google/cellgemma-e4b",
+        "section": "models",
+        "title": "google/cellgemma-e4b",
+        "url": "https://huggingface.co/google/cellgemma-e4b",
+        "score": 697,
+        "score_label": "697 likes · 18,170 downloads",
+        "author": "google",
+        "published": "2026-09-27T03:08:55.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-CohereLabs/cohere-transcribe-2.0",
+        "section": "models",
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "score": 342,
+        "score_label": "342 likes · 10 downloads",
+        "author": "CohereLabs",
+        "published": "2026-12-04T16:26:20.000Z",
+        "snippet": "automatic-speech-recognition · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-openbmb/MiniCPM5-15B-A2.5B",
+        "section": "models",
+        "title": "openbmb/MiniCPM5-15B-A2.5B",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+        "score": 980,
+        "score_label": "980 likes · 16,940 downloads",
+        "author": "openbmb",
+        "published": "2026-11-18T12:49:58.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+        "section": "newsletters",
+        "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+        "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-08T04:26:52+00:00",
+        "snippet": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/multiply/",
+        "section": "newsletters",
+        "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+        "url": "https://latent.space/p/multiply/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-07T22:44:03+00:00",
+        "snippet": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the ec…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/rsis-human-factors",
+        "section": "newsletters",
+        "title": "RSI's human factors",
+        "url": "https://www.interconnects.ai/p/rsis-human-factors",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-07T22:01:39+00:00",
+        "snippet": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/aisys/",
+        "section": "newsletters",
+        "title": "The Case for AI Systems Engineering",
+        "url": "https://latent.space/p/aisys/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-06T21:52:58+00:00",
+        "snippet": "A systems thinking approach to AI Engineering",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "section": "newsletters",
+        "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-06T05:37:01+00:00",
+        "snippet": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+        "extra_link": null
+      }
+    ]
+  }
+}

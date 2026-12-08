@@ -1,7 +1,24 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-07T09:59:37.072150+00:00",
+  "fetched_at": "2026-12-08T11:56:37.240939+00:00",
   "items": [
+    {
+      "id": "ecf957f0e7a13353",
+      "company": "Nox Metals",
+      "company_url": "https://startups.gallery/companies/nox-metals",
+      "amount": "$64M",
+      "round": "Series A",
+      "date": "2026-12-07",
+      "investor": "Khosla Ventures",
+      "investor_url": "https://startups.gallery/investors/khosla-ventures",
+      "source_url": "https://x.com/zanehengsperger/status/2129976733348860403?a=vmT_FPvlkCL3cWzZBiI&s=20",
+      "logo_url": "https://framerusercontent.com/images/HAbE74tf5NKOaBeKtE3ViuOE.jpeg?width=200&height=200",
+      "logo": "static/startups/images/527e4ae056392db1037d.jpg",
+      "description": "Nox Metals: Metals at the speed of software. Founded in 2025. See Nox Metals’s funding rounds, investors and open jobs.",
+      "image": "static/startups/images/741974c1abcaaf051163.jpg",
+      "image_url": "https://framerusercontent.com/images/uiLpqfCfq3ehHbtYI6frtMNLepk.webp?width=2000&height=1055",
+      "image_kind": "company artwork"
+    },
     {
       "id": "9128b3124739e67e",
       "company": "Pangram",
@@ -494,23 +511,6 @@
       "description": "Daylight Security: Managed agentic security services. Founded in 2025. See Daylight Security’s funding rounds, investors and open jobs.",
       "image_kind": "company artwork",
       "logo": "static/startups/images/cada8b2429d7be7cfcf6.jpg"
-    },
-    {
-      "id": "28871686ecd5dc29",
-      "company": "Mercor",
-      "company_url": "https://startups.gallery/companies/mercor",
-      "amount": "$750M",
-      "round": "Series D",
-      "date": "2026-11-10",
-      "investor": "Benchmark",
-      "investor_url": "https://startups.gallery/investors/benchmark",
-      "source_url": "https://www.mercor.com/blog/series-d/",
-      "logo_url": "https://framerusercontent.com/images/yLcxuA1ZEvi3Zj4r69MWSjxuzg.png?width=1448&height=1448",
-      "image": "static/startups/images/a00e05a77165d30dcd7a.jpg",
-      "image_url": "https://framerusercontent.com/images/GDsSAqv7CURq4TmFlGdMd82ain4.png?width=2048&height=620",
-      "description": "Mercor: Organizing human intelligence. Founded in 2023. See Mercor’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/99e99ec23086be690d43.png"
     }
   ]
 }
