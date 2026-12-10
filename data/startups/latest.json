@@ -1,7 +1,58 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-09T12:59:20.831622+00:00",
+  "fetched_at": "2026-12-10T15:29:38.901119+00:00",
   "items": [
+    {
+      "id": "b7c6763fa0ea17e8",
+      "company": "Rogo",
+      "company_url": "https://startups.gallery/companies/rogo",
+      "amount": "$400M",
+      "round": "Series E",
+      "date": "2026-12-10",
+      "investor": "General Catalyst",
+      "investor_url": "https://startups.gallery/investors/general-catalyst",
+      "source_url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
+      "logo_url": "https://framerusercontent.com/images/xUaIhclMFKQVjVVbuHMzPCy4hM.jpeg?width=200&height=200",
+      "logo": "static/startups/images/2dfae5ea30b9c48c8fc9.jpg",
+      "description": "Rogo: The AI platform for finance. Founded in 2022. See Rogo’s funding rounds, investors and open jobs.",
+      "image": "static/startups/images/c92e8f802f7d787fc781.png",
+      "image_url": "https://framerusercontent.com/images/gJOZAd8VOnL2ZHQZeirAd1ZIg.png?width=2400&height=1260",
+      "image_kind": "company artwork"
+    },
+    {
+      "id": "5dce90bb85caeae2",
+      "company": "Conduct",
+      "company_url": "https://startups.gallery/companies/conduct-ai",
+      "amount": "$100M",
+      "round": "Series B",
+      "date": "2026-12-10",
+      "investor": "ICONIQ",
+      "investor_url": "https://startups.gallery/investors/iconiq-growth",
+      "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
+      "logo_url": "https://framerusercontent.com/images/CS3HmmhojtCJcBoKQzO1FjzeajA.jpeg?width=200&height=200",
+      "logo": "static/startups/images/84aeb5749d5d5e2019ba.jpg",
+      "description": "Find top early-stage startups funded by leading investors like Y Combinator, Sequoia, and a16z. Find new jobs at startups and funding news — all in one place.",
+      "image": "static/startups/images/84aeb5749d5d5e2019ba.jpg",
+      "image_url": "https://framerusercontent.com/images/CS3HmmhojtCJcBoKQzO1FjzeajA.jpeg?width=200&height=200",
+      "image_kind": "logo"
+    },
+    {
+      "id": "cea51326412024a4",
+      "company": "Exa",
+      "company_url": "https://startups.gallery/companies/exa",
+      "amount": "$500M",
+      "round": "Series D",
+      "date": "2026-12-09",
+      "investor": "Menlo Ventures",
+      "investor_url": "https://startups.gallery/investors/menlo-ventures",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "logo_url": "https://framerusercontent.com/images/CEBlLrZWBIopDLy2fff9L2jJePQ.jpeg?width=200&height=200",
+      "logo": "static/startups/images/2bcad648cedddc2ad472.jpg",
+      "description": "Find top early-stage startups funded by leading investors like Y Combinator, Sequoia, and a16z. Find new jobs at startups and funding news — all in one place.",
+      "image": "static/startups/images/2bcad648cedddc2ad472.jpg",
+      "image_url": "https://framerusercontent.com/images/CEBlLrZWBIopDLy2fff9L2jJePQ.jpeg?width=200&height=200",
+      "image_kind": "logo"
+    },
     {
       "id": "404f20737962b7fb",
       "company": "Mecka",
@@ -13,11 +64,11 @@
       "investor_url": "https://startups.gallery/investors/lightspeed-venture-partners",
       "source_url": "https://www.forbes.com/sites/the-prompt/2026/12/08/how-a-27-year-old-sci-fi-fan-built-a-14-billion-robotics-startup/",
       "logo_url": "https://framerusercontent.com/images/MkBTzue6uj0jIXC75x6xbp9hss.jpeg?width=200&height=200",
-      "logo": "static/startups/images/cc3e7f24dfa65658e47d.jpg",
-      "description": "Mecka: The data engine for physical AI. Founded in 2024. See Mecka’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/3d4d92fdeb5ed3fc659a.jpg",
       "image_url": "https://framerusercontent.com/images/855jgJcibM2wRRt8CgGmrAM0BYQ.jpg?width=1200&height=630",
-      "image_kind": "company artwork"
+      "description": "Mecka: The data engine for physical AI. Founded in 2024. See Mecka’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/cc3e7f24dfa65658e47d.jpg"
     },
     {
       "id": "1059166fda5527b0",
@@ -30,11 +81,11 @@
       "investor_url": "https://startups.gallery/investors/kleiner-perkins",
       "source_url": "https://x.com/BrainCo_AI/status/2130346911760859634?a=804guYW7z9y4XbkA71M&s=20",
       "logo_url": "https://framerusercontent.com/images/I1xGIZQFaB3Yz2w1AchHQu45N0.jpeg?width=200&height=200",
-      "logo": "static/startups/images/03edeba7e2f4fd844123.jpg",
-      "description": "Brain Co: AI-native OS for regulated institutions. Founded in 2024. See Brain Co’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/a5561c24ab81dd94df11.png",
       "image_url": "https://framerusercontent.com/images/RQ3rTRYI32BVD8IIL1rfsn95PBM.png?width=2400&height=1260",
-      "image_kind": "company artwork"
+      "description": "Brain Co: AI-native OS for regulated institutions. Founded in 2024. See Brain Co’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/03edeba7e2f4fd844123.jpg"
     },
     {
       "id": "1aa1ae08485e080b",
@@ -47,11 +98,11 @@
       "investor_url": "https://startups.gallery/investors/dst-global",
       "source_url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation",
       "logo_url": "https://framerusercontent.com/images/x6LnNpdG9oY5BGvpUxOXH7PBiUM.jpeg?width=200&height=200",
-      "logo": "static/startups/images/13808bdd5892c475a492.jpg",
-      "description": "White Circle: Runtime AI safety and alignment infra. Founded in 2025. See White Circle’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/3f68ba17a76e649cbedf.jpg",
       "image_url": "https://framerusercontent.com/images/Oy249SAoTdQx4yy19Dj5XUd8TCc.jpeg?width=1500&height=500",
-      "image_kind": "company artwork"
+      "description": "White Circle: Runtime AI safety and alignment infra. Founded in 2025. See White Circle’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/13808bdd5892c475a492.jpg"
     },
     {
       "id": "81e7d8c0295e9779",
@@ -64,11 +115,11 @@
       "investor_url": "https://startups.gallery/investors/decibel-partners",
       "source_url": "https://www.zo.computer/blog/series-a",
       "logo_url": "https://framerusercontent.com/images/tSCcdixneUPJlR8y6OjYiXT4w.jpg?width=400&height=400",
-      "logo": "static/startups/images/2e58f713d2a98ec70002.jpg",
-      "description": "Zo Computer: The intelligent cloud computer. Founded in 2023. See Zo Computer’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/37849289e9ee094e7504.jpg",
       "image_url": "https://framerusercontent.com/images/QdEOnQT73svQqVBBkFmBGrPAk.webp?width=1500&height=500",
-      "image_kind": "company artwork"
+      "description": "Zo Computer: The intelligent cloud computer. Founded in 2023. See Zo Computer’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/2e58f713d2a98ec70002.jpg"
     },
     {
       "id": "ecf957f0e7a13353",
@@ -460,57 +511,6 @@
       "description": "Mirendil: Democratizing frontier AI R&D. Founded in 2026. See Mirendil’s funding rounds, investors and open jobs.",
       "image_kind": "company artwork",
       "logo": "static/startups/images/23000abebfc137bf0a40.jpg"
-    },
-    {
-      "id": "6067d76ec1ef0733",
-      "company": "Griffin",
-      "company_url": "https://startups.gallery/companies/griffin",
-      "amount": "$20M",
-      "round": "Series B",
-      "date": "2026-11-12",
-      "investor": "Notion Capital",
-      "investor_url": "https://startups.gallery/investors/notion-capital",
-      "source_url": "https://griffin.com/blog/series-b-announcement",
-      "logo_url": "https://framerusercontent.com/images/yNZgG9Zt0mXxu7MQ8edKXY1Kw.webp?width=300&height=300",
-      "image": "static/startups/images/e7304943dab03201cc8b.jpg",
-      "image_url": "https://framerusercontent.com/images/ZU71xVCQs1mxMsct84alUvBdkk.jpg?width=1875&height=1125",
-      "description": "Griffin: Banking-as-a-service platform. Founded in 2017. See Griffin’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/604b3268569a21454200.webp"
-    },
-    {
-      "id": "72a3901c833b2dbb",
-      "company": "Imprint",
-      "company_url": "https://startups.gallery/companies/imprint",
-      "amount": "$130M",
-      "round": "Venture",
-      "date": "2026-11-12",
-      "investor": "Positive Sum",
-      "investor_url": "https://startups.gallery/investors/positive-sum",
-      "source_url": "https://www.upstartsmedia.com/p/fintech-imprint-raises-130m",
-      "logo_url": "https://framerusercontent.com/images/irx9DmispilExyP8vX9HoywWM.webp?width=200&height=200",
-      "image": "static/startups/images/d0b82edbf4afe8e300f4.png",
-      "image_url": "https://framerusercontent.com/images/CVGaxWn2JW3mV5KWWXmkzXVM.png?width=1200&height=631",
-      "description": "Imprint: Modern co-branded credit cards. Founded in 2020. See Imprint’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/bfb7bd8c202c4de1ccd1.webp"
-    },
-    {
-      "id": "21939804ec3111cf",
-      "company": "Torus",
-      "company_url": "https://startups.gallery/companies/torus",
-      "amount": "$500M",
-      "round": "Series C",
-      "date": "2026-11-11",
-      "investor": "Magnetar",
-      "investor_url": "https://startups.gallery/investors/magnetar",
-      "source_url": "https://www.finsmes.com/2026/11/torus-raises-500m-in-funding.html",
-      "logo_url": "https://framerusercontent.com/images/ErEPgSE7kecC1jYjbLmH281qyc.webp?width=200&height=200",
-      "image": "static/startups/images/7f16f01eac4eabe8efad.avif",
-      "image_url": "https://framerusercontent.com/images/rmeXnPJTqNmbzT5TvhNAROdziRs.avif?width=1200&height=544",
-      "description": "Torus: Distributed energy and compute infrastructure. Founded in 2021. See Torus’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/8af205062933fc4343f3.webp"
     }
   ]
 }
