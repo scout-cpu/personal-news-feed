@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:37:09.442183+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50852005",
+        "section": "hackernews",
+        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "score": 1287,
+        "score_label": "1287 points",
+        "author": "theorchid",
+        "published": "2026-12-11T12:28:05+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50852005"
+        }
+      },
+      {
+        "id": "hn-50848787",
+        "section": "hackernews",
+        "title": "Is your son an open source AI hacker?",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "score": 869,
+        "score_label": "869 points",
+        "author": "lxe",
+        "published": "2026-12-11T05:00:21+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50848787"
+        }
+      },
+      {
+        "id": "hn-50847856",
+        "section": "hackernews",
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "score": 866,
+        "score_label": "866 points",
+        "author": "toss1",
+        "published": "2026-12-11T02:39:54+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50847856"
+        }
+      },
+      {
+        "id": "hn-50841026",
+        "section": "hackernews",
+        "title": "Gemini Transcribe 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "score": 565,
+        "score_label": "565 points",
+        "author": "acossta",
+        "published": "2026-12-10T17:17:34+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50841026"
+        }
+      },
+      {
+        "id": "hn-50847550",
+        "section": "hackernews",
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "score": 424,
+        "score_label": "424 points",
+        "author": "hackthemack",
+        "published": "2026-12-11T01:58:35+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50847550"
+        }
+      },
+      {
+        "id": "hn-50850418",
+        "section": "hackernews",
+        "title": "OpenFace – a permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "score": 367,
+        "score_label": "367 points",
+        "author": "RachelF",
+        "published": "2026-12-11T08:57:01+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50850418"
+        }
+      },
+      {
+        "id": "hn-50849320",
+        "section": "hackernews",
+        "title": "How to Make Real Pixel Art Games with AI",
+        "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+        "score": 230,
+        "score_label": "230 points",
+        "author": "kalasoo",
+        "published": "2026-12-11T06:19:26+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50849320"
+        }
+      },
+      {
+        "id": "hn-50842509",
+        "section": "hackernews",
+        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+        "url": "https://twitter.com/superalesha/status/2130956967006908910",
+        "score": 210,
+        "score_label": "210 points",
+        "author": "bigwheels",
+        "published": "2026-12-10T18:59:11+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50842509"
+        }
+      },
+      {
+        "id": "hn-50846892",
+        "section": "hackernews",
+        "title": "Artex: AI autonomous penetration testing system",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "score": 184,
+        "score_label": "184 points",
+        "author": "lobo_tuerto",
+        "published": "2026-12-11T00:31:36+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50846892"
+        }
+      },
+      {
+        "id": "hn-50843159",
+        "section": "hackernews",
+        "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+        "score": 166,
+        "score_label": "166 points",
+        "author": "wondersky",
+        "published": "2026-12-10T19:39:30+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50843159"
+        }
+      },
+      {
+        "id": "hn-50841671",
+        "section": "hackernews",
+        "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+        "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+        "score": 124,
+        "score_label": "124 points",
+        "author": "Betelbuddy",
+        "published": "2026-12-10T18:03:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50841671"
+        }
+      },
+      {
+        "id": "hn-50850547",
+        "section": "hackernews",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "score": 113,
+        "score_label": "113 points",
+        "author": "michalskibinski",
+        "published": "2026-12-11T09:13:04+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50850547"
+        }
+      },
+      {
+        "id": "hn-50842439",
+        "section": "hackernews",
+        "title": "Claude likes to silently change your contracts",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+        "score": 94,
+        "score_label": "94 points",
+        "author": "DeepLogin",
+        "published": "2026-12-10T18:55:46+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50842439"
+        }
+      },
+      {
+        "id": "hn-50840859",
+        "section": "hackernews",
+        "title": "What 490k people told Anthropic they want from AI",
+        "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+        "score": 94,
+        "score_label": "94 points",
+        "author": "acossta",
+        "published": "2026-12-10T17:04:23+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50840859"
+        }
+      },
+      {
+        "id": "hn-50840628",
+        "section": "hackernews",
+        "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+        "url": "https://news.ycombinator.com/item?id=50840628",
+        "score": 78,
+        "score_label": "78 points",
+        "author": "atarus",
+        "published": "2026-12-10T16:47:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50840628"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.17181",
+        "section": "papers",
+        "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "url": "https://huggingface.co/papers/2612.17181",
+        "score": 97,
+        "score_label": "97 upvotes",
+        "author": "Junwei He, Hongbo Ma, Qinfeng Xiao et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17181"
+        }
+      },
+      {
+        "id": "paper-2612.14777",
+        "section": "papers",
+        "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+        "url": "https://huggingface.co/papers/2612.14777",
+        "score": 85,
+        "score_label": "85 upvotes",
+        "author": "Liujia Ma, Yiming Hao, Jiewen Xiao et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditionin…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14777"
+        }
+      },
+      {
+        "id": "paper-2612.17246",
+        "section": "papers",
+        "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+        "url": "https://huggingface.co/papers/2612.17246",
+        "score": 81,
+        "score_label": "81 upvotes",
+        "author": "Fei Shen, Linrui Xu, Chuancheng Shi et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly witho…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17246"
+        }
+      },
+      {
+        "id": "paper-2612.17172",
+        "section": "papers",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "url": "https://huggingface.co/papers/2612.17172",
+        "score": 47,
+        "score_label": "47 upvotes",
+        "author": "Ruiyang Si, Guodong Lv, Jiayu Huang et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action represent…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17172"
+        }
+      },
+      {
+        "id": "paper-2612.15631",
+        "section": "papers",
+        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+        "url": "https://huggingface.co/papers/2612.15631",
+        "score": 40,
+        "score_label": "40 upvotes",
+        "author": "Zekai Zhang, Yanran Zhang, Shengming Yin et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15631"
+        }
+      },
+      {
+        "id": "paper-2612.15016",
+        "section": "papers",
+        "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+        "url": "https://huggingface.co/papers/2612.15016",
+        "score": 39,
+        "score_label": "39 upvotes",
+        "author": "Nemo Lv, Rio Yang, Nolan Ho et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary p…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15016"
+        }
+      },
+      {
+        "id": "paper-2612.16918",
+        "section": "papers",
+        "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+        "url": "https://huggingface.co/papers/2612.16918",
+        "score": 33,
+        "score_label": "33 upvotes",
+        "author": "Weiyu Zhao, Haozhe Xie, Shuo Yang et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning la…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16918"
+        }
+      },
+      {
+        "id": "paper-2612.16321",
+        "section": "papers",
+        "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+        "url": "https://huggingface.co/papers/2612.16321",
+        "score": 30,
+        "score_label": "30 upvotes",
+        "author": "Sule Bai, Ximan Liu, Shi-Yu Tian et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general cap…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16321"
+        }
+      },
+      {
+        "id": "paper-2612.16851",
+        "section": "papers",
+        "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+        "url": "https://huggingface.co/papers/2612.16851",
+        "score": 28,
+        "score_label": "28 upvotes",
+        "author": "Sangoh Kim, Jinhyeok Choi, Soojong Jeon et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance g…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16851"
+        }
+      },
+      {
+        "id": "paper-2612.15230",
+        "section": "papers",
+        "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.15230",
+        "score": 28,
+        "score_label": "28 upvotes",
+        "author": "Xikai Liu, Chunyang Li, Yingxin Li et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web sear…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15230"
+        }
+      },
+      {
+        "id": "paper-2612.16984",
+        "section": "papers",
+        "title": "Can Coding Agents Build Search Engines?",
+        "url": "https://huggingface.co/papers/2612.16984",
+        "score": 28,
+        "score_label": "28 upvotes",
+        "author": "Jianlyu Chen, Bingyu Yan, Haoran Jin et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating codi…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16984"
+        }
+      },
+      {
+        "id": "paper-2612.17346",
+        "section": "papers",
+        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "url": "https://huggingface.co/papers/2612.17346",
+        "score": 28,
+        "score_label": "28 upvotes",
+        "author": "Hongyang Du, Yunfei Xie, Cheng Wan et al.",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.17346"
+        }
+      },
+      {
+        "id": "paper-2612.17347",
+        "section": "papers",
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "url": "https://arxiv.org/abs/2612.17347",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Kartik Narayan, Tian Cao, Zhen Yang et al.",
+        "published": "2026-12-10T18:59:59Z",
+        "snippet": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17344",
+        "section": "papers",
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "url": "https://arxiv.org/abs/2612.17344",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Md Haider Zama, David Romero, Salman Khan et al.",
+        "published": "2026-12-10T18:59:55Z",
+        "snippet": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separ…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17340",
+        "section": "papers",
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "url": "https://arxiv.org/abs/2612.17340",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.",
+        "published": "2026-12-10T18:59:51Z",
+        "snippet": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restr…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17333",
+        "section": "papers",
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "url": "https://arxiv.org/abs/2612.17333",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al.",
+        "published": "2026-12-10T18:59:30Z",
+        "snippet": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17326",
+        "section": "papers",
+        "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+        "url": "https://arxiv.org/abs/2612.17326",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al.",
+        "published": "2026-12-10T18:58:48Z",
+        "snippet": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17324",
+        "section": "papers",
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "url": "https://arxiv.org/abs/2612.17324",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jieneng Chen, Ruihong Shen, Chengxin Qian et al.",
+        "published": "2026-12-10T18:58:45Z",
+        "snippet": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17322",
+        "section": "papers",
+        "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+        "url": "https://arxiv.org/abs/2612.17322",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yulun Zhang, Ren-jian Wang, Zixiang Jiang et al.",
+        "published": "2026-12-10T18:58:23Z",
+        "snippet": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempt…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.17321",
+        "section": "papers",
+        "title": "A reliable AI-powered Kaplan-Meier estimator",
+        "url": "https://arxiv.org/abs/2612.17321",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Rebecca Farina, Allen Goodman, Nikita Makarov et al.",
+        "published": "2026-12-10T18:58:07Z",
+        "snippet": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 8377,
+        "score_label": "8,377 likes · 244,580 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 3361,
+        "score_label": "3,361 likes · 24,144,575 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 2885,
+        "score_label": "2,885 likes · 7,178,563 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 1643,
+        "score_label": "1,643 likes · 2,793,716 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 3128,
+        "score_label": "3,128 likes · 36,815 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "score": 762,
+        "score_label": "762 likes · 3,749 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-01T19:10:20.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-CohereLabs/cohere-transcribe-2.0",
+        "section": "models",
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "score": 823,
+        "score_label": "823 likes · 18,559 downloads",
+        "author": "CohereLabs",
+        "published": "2026-12-04T16:26:20.000Z",
+        "snippet": "automatic-speech-recognition · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Nanbeige/Nanbeige4.3-3B",
+        "section": "models",
+        "title": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "score": 693,
+        "score_label": "693 likes · 5,992 downloads",
+        "author": "Nanbeige",
+        "published": "2026-12-08T01:40:01.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 3014,
+        "score_label": "3,014 likes · 43,114 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-strata-engine/Qwen4-35B-A3B-Strata",
+        "section": "models",
+        "title": "strata-engine/Qwen4-35B-A3B-Strata",
+        "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+        "score": 872,
+        "score_label": "872 likes · 1,458,348 downloads",
+        "author": "strata-engine",
+        "published": "2026-12-04T05:44:10.000Z",
+        "snippet": "text-generation",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "section": "newsletters",
+        "title": "Advice for new people in ML",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-11T14:29:50+00:00",
+        "snippet": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/lovable/",
+        "section": "newsletters",
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "url": "https://latent.space/p/lovable/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T21:51:50+00:00",
+        "snippet": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fa…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/decision-models-security/",
+        "section": "newsletters",
+        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "url": "https://latent.space/p/decision-models-security/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T14:00:00+00:00",
+        "snippet": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "section": "newsletters",
+        "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T04:44:23+00:00",
+        "snippet": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "section": "newsletters",
+        "title": "[AINews] Nano Banana 3: Editability is All You Need",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-09T12:07:44+00:00",
+        "snippet": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+        "extra_link": null
+      }
+    ]
+  }
+}

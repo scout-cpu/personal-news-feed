@@ -1,7 +1,24 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-10T15:29:38.901119+00:00",
+  "fetched_at": "2026-12-11T16:37:14.389577+00:00",
   "items": [
+    {
+      "id": "6c3b19515645d991",
+      "company": "Runlayer",
+      "company_url": "https://startups.gallery/companies/runlayer",
+      "amount": "$90M",
+      "round": "Series B",
+      "date": "2026-12-10",
+      "investor": "ICONIQ",
+      "investor_url": "https://startups.gallery/investors/iconiq-growth",
+      "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
+      "logo_url": "https://framerusercontent.com/images/Xyqz8gTJSHzBBGC0q19hhXmsg.webp?width=200&height=200",
+      "logo": "static/startups/images/c7b10e3d159b1794fffb.jpg",
+      "description": "Runlayer: Safer way to connect MCPs. Founded in 2025. See Runlayer’s funding rounds, investors and open jobs.",
+      "image": "static/startups/images/51afc488130c7133cff4.jpg",
+      "image_url": "https://framerusercontent.com/images/TtzSovVIygh9wQpUbEn6wEV0e0Q.avif?width=1920&height=1008",
+      "image_kind": "company artwork"
+    },
     {
       "id": "b7c6763fa0ea17e8",
       "company": "Rogo",
@@ -13,11 +30,11 @@
       "investor_url": "https://startups.gallery/investors/general-catalyst",
       "source_url": "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance",
       "logo_url": "https://framerusercontent.com/images/xUaIhclMFKQVjVVbuHMzPCy4hM.jpeg?width=200&height=200",
-      "logo": "static/startups/images/2dfae5ea30b9c48c8fc9.jpg",
-      "description": "Rogo: The AI platform for finance. Founded in 2022. See Rogo’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/c92e8f802f7d787fc781.png",
       "image_url": "https://framerusercontent.com/images/gJOZAd8VOnL2ZHQZeirAd1ZIg.png?width=2400&height=1260",
-      "image_kind": "company artwork"
+      "description": "Rogo: The AI platform for finance. Founded in 2022. See Rogo’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/2dfae5ea30b9c48c8fc9.jpg"
     },
     {
       "id": "5dce90bb85caeae2",
@@ -30,11 +47,11 @@
       "investor_url": "https://startups.gallery/investors/iconiq-growth",
       "source_url": "https://conduct.ai/blog/conduct-raises-100-million",
       "logo_url": "https://framerusercontent.com/images/CS3HmmhojtCJcBoKQzO1FjzeajA.jpeg?width=200&height=200",
-      "logo": "static/startups/images/84aeb5749d5d5e2019ba.jpg",
-      "description": "Find top early-stage startups funded by leading investors like Y Combinator, Sequoia, and a16z. Find new jobs at startups and funding news — all in one place.",
-      "image": "static/startups/images/84aeb5749d5d5e2019ba.jpg",
-      "image_url": "https://framerusercontent.com/images/CS3HmmhojtCJcBoKQzO1FjzeajA.jpeg?width=200&height=200",
-      "image_kind": "logo"
+      "image": "static/startups/images/26086eb6fb19d718308d.jpg",
+      "image_url": "https://framerusercontent.com/images/2Fk9JdvwhuiEeiOJGvNj9oWUs.jpg?width=1200&height=630",
+      "description": "Conduct: AI for your SAP customizations. Founded in 2024. See Conduct’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/84aeb5749d5d5e2019ba.jpg"
     },
     {
       "id": "cea51326412024a4",
@@ -47,11 +64,11 @@
       "investor_url": "https://startups.gallery/investors/menlo-ventures",
       "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       "logo_url": "https://framerusercontent.com/images/CEBlLrZWBIopDLy2fff9L2jJePQ.jpeg?width=200&height=200",
-      "logo": "static/startups/images/2bcad648cedddc2ad472.jpg",
-      "description": "Find top early-stage startups funded by leading investors like Y Combinator, Sequoia, and a16z. Find new jobs at startups and funding news — all in one place.",
-      "image": "static/startups/images/2bcad648cedddc2ad472.jpg",
-      "image_url": "https://framerusercontent.com/images/CEBlLrZWBIopDLy2fff9L2jJePQ.jpeg?width=200&height=200",
-      "image_kind": "logo"
+      "image": "static/startups/images/2a1018b32bf16be70e96.jpg",
+      "image_url": "https://framerusercontent.com/images/2X1KwEqg2hXihHEOxItuk70U65I.jpeg?width=1200&height=630",
+      "description": "Exa: The search engine powering AI. Founded in 2021. See Exa’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/2bcad648cedddc2ad472.jpg"
     },
     {
       "id": "404f20737962b7fb",
@@ -494,23 +511,6 @@
       "description": "LangChain: Easily integrate LLMs into your apps. Founded in 2022. See LangChain’s funding rounds, investors and open jobs.",
       "image_kind": "company artwork",
       "logo": "static/startups/images/99b3d4790297243f979a.jpg"
-    },
-    {
-      "id": "c7d6901bb9f052a8",
-      "company": "Mirendil",
-      "company_url": "https://startups.gallery/companies/mirendil",
-      "amount": "$1B",
-      "round": "Series A",
-      "date": "2026-11-12",
-      "investor": "Kleiner Perkins",
-      "investor_url": "https://startups.gallery/investors/kleiner-perkins",
-      "source_url": "https://www.linkedin.com/posts/mirendil_today-were-announcing-our-1b-series-a-activity-7526692751686545408-MBkk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc",
-      "logo_url": "https://framerusercontent.com/images/uem4eVoAJjpDMC3TFmEBuF4Z3g.jpeg?width=200&height=200",
-      "image": "static/startups/images/83bab6fbea8181bfae39.jpg",
-      "image_url": "https://framerusercontent.com/images/jaKXnFnFotpSutxmLdOSzkUxn4w.jpeg?width=800&height=450",
-      "description": "Mirendil: Democratizing frontier AI R&D. Founded in 2026. See Mirendil’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/23000abebfc137bf0a40.jpg"
     }
   ]
 }
