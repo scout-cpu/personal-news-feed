@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T15:41:28.572281+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50857431",
+        "section": "hackernews",
+        "title": "GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "score": 1598,
+        "score_label": "1598 points",
+        "author": "sfkgtbor",
+        "published": "2026-12-11T18:57:48+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        }
+      },
+      {
+        "id": "hn-50855390",
+        "section": "hackernews",
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "score": 478,
+        "score_label": "478 points",
+        "author": "tosh",
+        "published": "2026-12-11T16:36:22+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50855390"
+        }
+      },
+      {
+        "id": "hn-50859326",
+        "section": "hackernews",
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "score": 465,
+        "score_label": "465 points",
+        "author": "waximabbax",
+        "published": "2026-12-11T21:12:51+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50859326"
+        }
+      },
+      {
+        "id": "hn-50863065",
+        "section": "hackernews",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "score": 419,
+        "score_label": "419 points",
+        "author": "LatentFox",
+        "published": "2026-12-12T06:09:21+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50863065"
+        }
+      },
+      {
+        "id": "hn-50854831",
+        "section": "hackernews",
+        "title": "Ask HN: Technical books for learning AI?",
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "score": 284,
+        "score_label": "284 points",
+        "author": "Hack3r1729",
+        "published": "2026-12-11T15:57:15+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50854831"
+        }
+      },
+      {
+        "id": "hn-50855968",
+        "section": "hackernews",
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "score": 215,
+        "score_label": "215 points",
+        "author": "mrkn1",
+        "published": "2026-12-11T17:12:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50855968"
+        }
+      },
+      {
+        "id": "hn-50861666",
+        "section": "hackernews",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "score": 87,
+        "score_label": "87 points",
+        "author": "baursha",
+        "published": "2026-12-12T01:34:36+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50861666"
+        }
+      },
+      {
+        "id": "hn-50860283",
+        "section": "hackernews",
+        "title": "AI is about to bestow income inequality we've never seen before",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "score": 65,
+        "score_label": "65 points",
+        "author": "tejohnso",
+        "published": "2026-12-11T22:36:40+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50860283"
+        }
+      },
+      {
+        "id": "hn-50855832",
+        "section": "hackernews",
+        "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+        "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+        "score": 60,
+        "score_label": "60 points",
+        "author": "mooreds",
+        "published": "2026-12-11T17:03:34+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50855832"
+        }
+      },
+      {
+        "id": "hn-50858149",
+        "section": "hackernews",
+        "title": "Google raises Gemini 4 prices by 25%",
+        "url": "https://aistudio.google.com/docs/changelog",
+        "score": 38,
+        "score_label": "38 points",
+        "author": "xpl",
+        "published": "2026-12-11T19:42:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50858149"
+        }
+      },
+      {
+        "id": "hn-50864361",
+        "section": "hackernews",
+        "title": "One-shot fifteen minute game creation as an AI benchmark",
+        "url": "https://news.ycombinator.com/item?id=50864361",
+        "score": 30,
+        "score_label": "30 points",
+        "author": "armcat",
+        "published": "2026-12-12T10:19:00+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50864361"
+        }
+      },
+      {
+        "id": "hn-50863489",
+        "section": "hackernews",
+        "title": "Is AI killing Advent of Code? It's half the size it used to be",
+        "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+        "score": 27,
+        "score_label": "27 points",
+        "author": "__natty__",
+        "published": "2026-12-12T07:46:04+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50863489"
+        }
+      },
+      {
+        "id": "hn-50859956",
+        "section": "hackernews",
+        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+        "url": "https://news.ycombinator.com/item?id=50859956",
+        "score": 25,
+        "score_label": "25 points",
+        "author": "memjay",
+        "published": "2026-12-11T22:04:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50859956"
+        }
+      },
+      {
+        "id": "hn-50862931",
+        "section": "hackernews",
+        "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "score": 21,
+        "score_label": "21 points",
+        "author": "TheAlchemist",
+        "published": "2026-12-12T05:36:53+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50862931"
+        }
+      },
+      {
+        "id": "hn-50862399",
+        "section": "hackernews",
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "url": "https://rdui.app",
+        "score": 20,
+        "score_label": "20 points",
+        "author": "danwills",
+        "published": "2026-12-12T03:38:42+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50862399"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.15910",
+        "section": "papers",
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "url": "https://huggingface.co/papers/2612.15910",
+        "score": 40,
+        "score_label": "40 upvotes",
+        "author": "Mingrui Zhao, Pengkai Zhu, Sunil Hadap et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation meth…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15910"
+        }
+      },
+      {
+        "id": "paper-2612.15464",
+        "section": "papers",
+        "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+        "url": "https://huggingface.co/papers/2612.15464",
+        "score": 40,
+        "score_label": "40 upvotes",
+        "author": "Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modi…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.15464"
+        }
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 8786,
+        "score_label": "8,786 likes · 269,386 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 1877,
+        "score_label": "1,877 likes · 3,618,347 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 3533,
+        "score_label": "3,533 likes · 26,277,564 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 3196,
+        "score_label": "3,196 likes · 8,804,525 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "score": 879,
+        "score_label": "879 likes · 5,285 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-01T19:10:20.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-CohereLabs/cohere-transcribe-2.0",
+        "section": "models",
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "score": 897,
+        "score_label": "897 likes · 23,495 downloads",
+        "author": "CohereLabs",
+        "published": "2026-12-04T16:26:20.000Z",
+        "snippet": "automatic-speech-recognition · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 3185,
+        "score_label": "3,185 likes · 38,963 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Nanbeige/Nanbeige4.3-3B",
+        "section": "models",
+        "title": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "score": 1180,
+        "score_label": "1,180 likes · 8,899 downloads",
+        "author": "Nanbeige",
+        "published": "2026-12-08T01:40:01.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "score": 677,
+        "score_label": "677 likes · 226,219 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-07T17:02:52.000Z",
+        "snippet": "image-to-image · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-Amazon-FMR/Ergo",
+        "section": "models",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "score": 3074,
+        "score_label": "3,074 likes · 48,112 downloads",
+        "author": "Amazon-FMR",
+        "published": "2026-11-23T19:59:25.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "section": "newsletters",
+        "title": "How US and Chinese LLMs Build on Each Other",
+        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "score": null,
+        "score_label": "Ahead of AI",
+        "author": "Ahead of AI",
+        "published": "2026-12-12T12:21:28+00:00",
+        "snippet": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "section": "newsletters",
+        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-12T04:30:34+00:00",
+        "snippet": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "section": "newsletters",
+        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-12T01:57:00+00:00",
+        "snippet": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "section": "newsletters",
+        "title": "Advice for new people in ML",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-11T14:29:50+00:00",
+        "snippet": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/lovable/",
+        "section": "newsletters",
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "url": "https://latent.space/p/lovable/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T21:51:50+00:00",
+        "snippet": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fa…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/decision-models-security/",
+        "section": "newsletters",
+        "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+        "url": "https://latent.space/p/decision-models-security/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T14:00:00+00:00",
+        "snippet": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "section": "newsletters",
+        "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T04:44:23+00:00",
+        "snippet": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+        "extra_link": null
+      }
+    ]
+  }
+}

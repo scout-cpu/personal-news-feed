@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-11T16:37:14.389577+00:00",
+  "fetched_at": "2026-12-12T15:41:32.044394+00:00",
   "items": [
     {
       "id": "6c3b19515645d991",
@@ -13,11 +13,11 @@
       "investor_url": "https://startups.gallery/investors/iconiq-growth",
       "source_url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella",
       "logo_url": "https://framerusercontent.com/images/Xyqz8gTJSHzBBGC0q19hhXmsg.webp?width=200&height=200",
-      "logo": "static/startups/images/c7b10e3d159b1794fffb.jpg",
-      "description": "Runlayer: Safer way to connect MCPs. Founded in 2025. See Runlayer’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/51afc488130c7133cff4.jpg",
       "image_url": "https://framerusercontent.com/images/TtzSovVIygh9wQpUbEn6wEV0e0Q.avif?width=1920&height=1008",
-      "image_kind": "company artwork"
+      "description": "Runlayer: Safer way to connect MCPs. Founded in 2025. See Runlayer’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/c7b10e3d159b1794fffb.jpg"
     },
     {
       "id": "b7c6763fa0ea17e8",
