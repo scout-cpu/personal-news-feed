@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T14:34:54.513889+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50869544",
+        "section": "hackernews",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "score": 189,
+        "score_label": "189 points",
+        "author": "serdemozkan",
+        "published": "2026-12-12T21:00:02+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50869544"
+        }
+      },
+      {
+        "id": "hn-50869920",
+        "section": "hackernews",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "score": 120,
+        "score_label": "120 points",
+        "author": "ColinWright",
+        "published": "2026-12-12T21:35:37+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50869920"
+        }
+      },
+      {
+        "id": "hn-50868206",
+        "section": "hackernews",
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+        "score": 69,
+        "score_label": "69 points",
+        "author": "yogthos",
+        "published": "2026-12-12T18:43:23+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50868206"
+        }
+      },
+      {
+        "id": "hn-50869666",
+        "section": "hackernews",
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "url": "https://claude.com/pricing",
+        "score": 67,
+        "score_label": "67 points",
+        "author": "franze",
+        "published": "2026-12-12T21:12:15+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50869666"
+        }
+      },
+      {
+        "id": "hn-50869673",
+        "section": "hackernews",
+        "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "url": "https://100toolkit.com/blog/uvb-76/",
+        "score": 55,
+        "score_label": "55 points",
+        "author": "defly",
+        "published": "2026-12-12T21:12:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50869673"
+        }
+      },
+      {
+        "id": "hn-50870210",
+        "section": "hackernews",
+        "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+        "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+        "score": 30,
+        "score_label": "30 points",
+        "author": "thoughtpeddler",
+        "published": "2026-12-12T22:03:58+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50870210"
+        }
+      },
+      {
+        "id": "hn-50868301",
+        "section": "hackernews",
+        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "score": 26,
+        "score_label": "26 points",
+        "author": "thevilish",
+        "published": "2026-12-12T18:52:38+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50868301"
+        }
+      },
+      {
+        "id": "hn-50866957",
+        "section": "hackernews",
+        "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+        "url": "https://cribbinsb.github.io/nanocodec/",
+        "score": 20,
+        "score_label": "20 points",
+        "author": "bernandocribben",
+        "published": "2026-12-12T16:36:49+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50866957"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.14377",
+        "section": "papers",
+        "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+        "url": "https://huggingface.co/papers/2612.14377",
+        "score": 33,
+        "score_label": "33 upvotes",
+        "author": "Zetian Song, Yijin Wang, Qize Yu et al.",
+        "published": "2026-12-08T19:00:00.000Z",
+        "snippet": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reac…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14377"
+        }
+      }
+    ],
+    "models": [
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 9109,
+        "score_label": "9,109 likes · 290,818 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 2001,
+        "score_label": "2,001 likes · 4,099,129 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 3668,
+        "score_label": "3,668 likes · 28,462,711 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 3369,
+        "score_label": "3,369 likes · 10,046,735 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "score": 954,
+        "score_label": "954 likes · 6,432 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-01T19:10:20.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-CohereLabs/cohere-transcribe-2.0",
+        "section": "models",
+        "title": "CohereLabs/cohere-transcribe-2.0",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "score": 930,
+        "score_label": "930 likes · 26,424 downloads",
+        "author": "CohereLabs",
+        "published": "2026-12-04T16:26:20.000Z",
+        "snippet": "automatic-speech-recognition · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Nanbeige/Nanbeige4.3-3B",
+        "section": "models",
+        "title": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "score": 1234,
+        "score_label": "1,234 likes · 10,420 downloads",
+        "author": "Nanbeige",
+        "published": "2026-12-08T01:40:01.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-baidu/Unlimited-SVG",
+        "section": "models",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "score": 3215,
+        "score_label": "3,215 likes · 40,463 downloads",
+        "author": "baidu",
+        "published": "2026-11-25T03:40:42.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "score": 765,
+        "score_label": "765 likes · 267,159 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-07T17:02:52.000Z",
+        "snippet": "image-to-image · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-ACE-Music/ACE-Music-V1-Flash",
+        "section": "models",
+        "title": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "score": 510,
+        "score_label": "510 likes · 3,428 downloads",
+        "author": "ACE-Music",
+        "published": "2026-12-11T04:24:00.000Z",
+        "snippet": "text-to-audio · ace-music",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "section": "newsletters",
+        "title": "How US and Chinese LLMs Build on Each Other",
+        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "score": null,
+        "score_label": "Ahead of AI",
+        "author": "Ahead of AI",
+        "published": "2026-12-12T12:21:28+00:00",
+        "snippet": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "section": "newsletters",
+        "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-12T04:30:34+00:00",
+        "snippet": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "section": "newsletters",
+        "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-12T01:57:00+00:00",
+        "snippet": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "section": "newsletters",
+        "title": "Advice for new people in ML",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-11T14:29:50+00:00",
+        "snippet": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/lovable/",
+        "section": "newsletters",
+        "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+        "url": "https://latent.space/p/lovable/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-10T21:51:50+00:00",
+        "snippet": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fa…",
+        "extra_link": null
+      }
+    ]
+  }
+}
