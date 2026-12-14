@@ -1,7 +1,24 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-13T14:34:59.760838+00:00",
+  "fetched_at": "2026-12-14T15:53:36.013388+00:00",
   "items": [
+    {
+      "id": "6be3a9223781f2d0",
+      "company": "Antares",
+      "company_url": "https://startups.gallery/companies/antares",
+      "amount": "$465M",
+      "round": "Series D",
+      "date": "2026-12-14",
+      "investor": "Paradigm",
+      "investor_url": "https://startups.gallery/investors/paradigm",
+      "source_url": "https://lnkd.in/p/gWHb2M7q",
+      "logo_url": "https://framerusercontent.com/images/nzHqGeaHu4bZ12RCd1s8aEXgDWA.jpeg?width=200&height=200",
+      "logo": "static/startups/images/dd9282e945bf1ba2988f.jpg",
+      "description": "Antares: We build microreactors for critical missions. Founded in 2023. See Antares’s funding rounds, investors and open jobs.",
+      "image": "static/startups/images/dd9282e945bf1ba2988f.jpg",
+      "image_url": "https://framerusercontent.com/images/nzHqGeaHu4bZ12RCd1s8aEXgDWA.jpeg?width=200&height=200",
+      "image_kind": "logo"
+    },
     {
       "id": "6c3b19515645d991",
       "company": "Runlayer",
@@ -494,23 +511,6 @@
       "description": "Dreamteam: AI-native CRM. Founded in 2025. See Dreamteam’s funding rounds, investors and open jobs.",
       "image_kind": "company artwork",
       "logo": "static/startups/images/b328de508e78577aad29.jpg"
-    },
-    {
-      "id": "e8fc0097f40489da",
-      "company": "LangChain",
-      "company_url": "https://startups.gallery/companies/langchain",
-      "amount": "$300M",
-      "round": "Series C",
-      "date": "2026-11-13",
-      "investor": "CapitalG",
-      "investor_url": "https://startups.gallery/investors/capitalg",
-      "source_url": "https://www.wsj.com/cio-journal/ai-startup-langchain-more-than-doubles-its-valuation-to-3-billion-f83377ad",
-      "logo_url": "https://framerusercontent.com/images/OctLdMnR7s5YUtPJyxZnvbd6U.jpg?width=400&height=400",
-      "image": "static/startups/images/8b4a8592395e0d1345e2.png",
-      "image_url": "https://framerusercontent.com/images/VWNqXk64RDfDppM9fLTnowpB9k.png?width=1200&height=630",
-      "description": "LangChain: Easily integrate LLMs into your apps. Founded in 2022. See LangChain’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/99b3d4790297243f979a.jpg"
     }
   ]
 }
