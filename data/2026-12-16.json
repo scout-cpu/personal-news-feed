@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T20:27:36.427542+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-50899404",
+        "section": "hackernews",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "score": 882,
+        "score_label": "882 points",
+        "author": "bigwheels",
+        "published": "2026-12-15T00:41:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50899404"
+        }
+      },
+      {
+        "id": "hn-50905666",
+        "section": "hackernews",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "score": 191,
+        "score_label": "191 points",
+        "author": "technics256",
+        "published": "2026-12-15T14:53:47+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50905666"
+        }
+      },
+      {
+        "id": "hn-50899093",
+        "section": "hackernews",
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+        "score": 143,
+        "score_label": "143 points",
+        "author": "slopinthebag",
+        "published": "2026-12-15T00:05:28+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50899093"
+        }
+      },
+      {
+        "id": "hn-50899739",
+        "section": "hackernews",
+        "title": "Brazil's Nubank will provide an MCP server for AI agents",
+        "url": "https://nu-mcp.nubank.com.br/?lang=en",
+        "score": 120,
+        "score_label": "120 points",
+        "author": "vilasa",
+        "published": "2026-12-15T01:24:02+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50899739"
+        }
+      },
+      {
+        "id": "hn-50906767",
+        "section": "hackernews",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "score": 110,
+        "score_label": "110 points",
+        "author": "jo3_l",
+        "published": "2026-12-15T16:19:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50906767"
+        }
+      },
+      {
+        "id": "hn-50905922",
+        "section": "hackernews",
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "score": 74,
+        "score_label": "74 points",
+        "author": "gmays",
+        "published": "2026-12-15T15:13:59+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50905922"
+        }
+      },
+      {
+        "id": "hn-50905945",
+        "section": "hackernews",
+        "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "score": 60,
+        "score_label": "60 points",
+        "author": "danielmillward",
+        "published": "2026-12-15T15:15:41+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50905945"
+        }
+      },
+      {
+        "id": "hn-50901955",
+        "section": "hackernews",
+        "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+        "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+        "score": 42,
+        "score_label": "42 points",
+        "author": "N_Lens",
+        "published": "2026-12-15T07:26:51+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50901955"
+        }
+      },
+      {
+        "id": "hn-50897003",
+        "section": "hackernews",
+        "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+        "score": 37,
+        "score_label": "37 points",
+        "author": "spootydooty",
+        "published": "2026-12-14T20:58:22+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50897003"
+        }
+      },
+      {
+        "id": "hn-50906326",
+        "section": "hackernews",
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "url": "https://arxiv.org/abs/2612.19018",
+        "score": 35,
+        "score_label": "35 points",
+        "author": "donk8r",
+        "published": "2026-12-15T15:44:26+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50906326"
+        }
+      },
+      {
+        "id": "hn-50903238",
+        "section": "hackernews",
+        "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+        "url": "https://news.ycombinator.com/item?id=50903238",
+        "score": 32,
+        "score_label": "32 points",
+        "author": "yonisto",
+        "published": "2026-12-15T10:40:41+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50903238"
+        }
+      },
+      {
+        "id": "hn-50897796",
+        "section": "hackernews",
+        "title": "Google suspends work with AI data labeling startup Mercor",
+        "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+        "score": 30,
+        "score_label": "30 points",
+        "author": "mrkn1",
+        "published": "2026-12-14T21:58:06+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50897796"
+        }
+      },
+      {
+        "id": "hn-50897446",
+        "section": "hackernews",
+        "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+        "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+        "score": 30,
+        "score_label": "30 points",
+        "author": "makaimc",
+        "published": "2026-12-14T21:31:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50897446"
+        }
+      },
+      {
+        "id": "hn-50902486",
+        "section": "hackernews",
+        "title": "Evidence from Scaling Agents at Anthropic",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "score": 29,
+        "score_label": "29 points",
+        "author": "opwizardx",
+        "published": "2026-12-15T08:52:19+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50902486"
+        }
+      },
+      {
+        "id": "hn-50900415",
+        "section": "hackernews",
+        "title": "Make your own phone widgets with Claude",
+        "url": "https://claude.com/resources/articles/make-widgets",
+        "score": 28,
+        "score_label": "28 points",
+        "author": "foohis",
+        "published": "2026-12-15T03:05:37+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50900415"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.18501",
+        "section": "papers",
+        "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+        "url": "https://huggingface.co/papers/2612.18501",
+        "score": 101,
+        "score_label": "101 upvotes",
+        "author": "Yixiong Chen, Yue Ma, Shujia Liang et al.",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a bench…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18501"
+        }
+      },
+      {
+        "id": "paper-2612.19038",
+        "section": "papers",
+        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "url": "https://huggingface.co/papers/2612.19038",
+        "score": 68,
+        "score_label": "68 upvotes",
+        "author": "Dingkang Liang, Sifan Tu, Yilin Zhao et al.",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain funda…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19038"
+        }
+      },
+      {
+        "id": "paper-2612.21728",
+        "section": "papers",
+        "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "url": "https://huggingface.co/papers/2612.21728",
+        "score": 43,
+        "score_label": "43 upvotes",
+        "author": "ZhiYuan Feng, Zhenhua Liu, Yu Deng et al.",
+        "published": "2026-12-13T19:00:00.000Z",
+        "snippet": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, th…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.21728"
+        }
+      },
+      {
+        "id": "paper-2612.19433",
+        "section": "papers",
+        "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+        "url": "https://huggingface.co/papers/2612.19433",
+        "score": 36,
+        "score_label": "36 upvotes",
+        "author": "Xingsong Ye, Yongkun Du, Yuchen Su et al.",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can halluc…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.19433"
+        }
+      },
+      {
+        "id": "paper-2612.20313",
+        "section": "papers",
+        "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+        "url": "https://huggingface.co/papers/2612.20313",
+        "score": 35,
+        "score_label": "35 upvotes",
+        "author": "Zhengqing Yuan, Jiahao Li, Qin Zhang",
+        "published": "2026-12-11T19:00:00.000Z",
+        "snippet": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.20313"
+        }
+      },
+      {
+        "id": "paper-2612.18082",
+        "section": "papers",
+        "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+        "url": "https://huggingface.co/papers/2612.18082",
+        "score": 34,
+        "score_label": "34 upvotes",
+        "author": "CAMEL-AI. org, Guohao Li, Wendong Fan et al.",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18082"
+        }
+      },
+      {
+        "id": "paper-2612.22942",
+        "section": "papers",
+        "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+        "url": "https://huggingface.co/papers/2612.22942",
+        "score": 26,
+        "score_label": "26 upvotes",
+        "author": "Jini Yang, Chenglin Cui, Seungryong Kim et al.",
+        "published": "2026-12-13T19:00:00.000Z",
+        "snippet": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anc…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22942"
+        }
+      },
+      {
+        "id": "paper-2612.20551",
+        "section": "papers",
+        "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+        "url": "https://huggingface.co/papers/2612.20551",
+        "score": 26,
+        "score_label": "26 upvotes",
+        "author": "Yanfei Zhang, Xu Lin, Gengsheng Li et al.",
+        "published": "2026-12-12T19:00:00.000Z",
+        "snippet": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-E…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.20551"
+        }
+      },
+      {
+        "id": "paper-2612.22396",
+        "section": "papers",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "url": "https://huggingface.co/papers/2612.22396",
+        "score": 25,
+        "score_label": "25 upvotes",
+        "author": "Hao Ai, Qi Cai, Jingwen Chen et al.",
+        "published": "2026-12-13T19:00:00.000Z",
+        "snippet": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.22396"
+        }
+      },
+      {
+        "id": "paper-2612.18192",
+        "section": "papers",
+        "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+        "url": "https://huggingface.co/papers/2612.18192",
+        "score": 23,
+        "score_label": "23 upvotes",
+        "author": "Kaichen He, Siyuan Cao, Zihao Wang et al.",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18192"
+        }
+      },
+      {
+        "id": "paper-2612.16507",
+        "section": "papers",
+        "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+        "url": "https://huggingface.co/papers/2612.16507",
+        "score": 22,
+        "score_label": "22 upvotes",
+        "author": "Tao Han, Haiyan Yin, Jie-Jing Shao",
+        "published": "2026-12-09T19:00:00.000Z",
+        "snippet": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to a…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16507"
+        }
+      },
+      {
+        "id": "paper-2612.18693",
+        "section": "papers",
+        "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+        "url": "https://huggingface.co/papers/2612.18693",
+        "score": 17,
+        "score_label": "17 upvotes",
+        "author": "Youngbeom Yoo, Seoung Wug Oh, Seon Joo Kim",
+        "published": "2026-12-10T19:00:00.000Z",
+        "snippet": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each que…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.18693"
+        }
+      },
+      {
+        "id": "paper-2612.22962",
+        "section": "papers",
+        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.22962",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.",
+        "published": "2026-12-14T18:59:51Z",
+        "snippet": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22960",
+        "section": "papers",
+        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+        "url": "https://arxiv.org/abs/2612.22960",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
+        "published": "2026-12-14T18:59:41Z",
+        "snippet": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-orde…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22959",
+        "section": "papers",
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "url": "https://arxiv.org/abs/2612.22959",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Wenrui Bao, Anh Dao, Chetan Choudhary et al.",
+        "published": "2026-12-14T18:59:36Z",
+        "snippet": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22953",
+        "section": "papers",
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "url": "https://arxiv.org/abs/2612.22953",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Bihe Zhao, Xun Wang, Franziska Boenisch et al.",
+        "published": "2026-12-14T18:59:16Z",
+        "snippet": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22952",
+        "section": "papers",
+        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+        "url": "https://arxiv.org/abs/2612.22952",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Arkan Kautsar, Shibo Jin",
+        "published": "2026-12-14T18:59:13Z",
+        "snippet": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22951",
+        "section": "papers",
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "url": "https://arxiv.org/abs/2612.22951",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.",
+        "published": "2026-12-14T18:59:05Z",
+        "snippet": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the curr…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22939",
+        "section": "papers",
+        "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+        "url": "https://arxiv.org/abs/2612.22939",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu et al.",
+        "published": "2026-12-14T18:57:58Z",
+        "snippet": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.22935",
+        "section": "papers",
+        "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+        "url": "https://arxiv.org/abs/2612.22935",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Nengneng Yu, Peiqing Chen, Yuchen You et al.",
+        "published": "2026-12-14T18:57:31Z",
+        "snippet": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "section": "models",
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "score": 2764,
+        "score_label": "2,764 likes · 22,018 downloads",
+        "author": "deepseek-ai",
+        "published": "2026-12-12T15:40:56.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 9879,
+        "score_label": "9,879 likes · 331,870 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "score": 3798,
+        "score_label": "3,798 likes · 12,116,254 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-04T06:23:33.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "score": 1180,
+        "score_label": "1,180 likes · 7,989 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-01T19:10:20.000Z",
+        "snippet": "image-to-image · diffusers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "section": "models",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "score": 2246,
+        "score_label": "2,246 likes · 4,766,974 downloads",
+        "author": "ISTA-DASLab",
+        "published": "2026-12-05T18:27:15.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Qwen4-35B-A3B-GGUF",
+        "section": "models",
+        "title": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "score": 3988,
+        "score_label": "3,988 likes · 31,858,394 downloads",
+        "author": "unsloth",
+        "published": "2026-12-03T04:11:31.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-ACE-Music/ACE-Music-V1-Flash",
+        "section": "models",
+        "title": "ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "score": 835,
+        "score_label": "835 likes · 6,745 downloads",
+        "author": "ACE-Music",
+        "published": "2026-12-11T04:24:00.000Z",
+        "snippet": "text-to-audio · ace-music",
+        "extra_link": null
+      },
+      {
+        "id": "model-Nanbeige/Nanbeige4.3-3B",
+        "section": "models",
+        "title": "Nanbeige/Nanbeige4.3-3B",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "score": 1558,
+        "score_label": "1,558 likes · 14,787 downloads",
+        "author": "Nanbeige",
+        "published": "2026-12-08T01:40:01.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "section": "models",
+        "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "score": 1004,
+        "score_label": "1,004 likes · 384,341 downloads",
+        "author": "ideogram-ai",
+        "published": "2026-12-07T17:02:52.000Z",
+        "snippet": "image-to-image · diffusion-single-file",
+        "extra_link": null
+      },
+      {
+        "id": "model-ukisai/Swift-Qwen4-35B-A3B",
+        "section": "models",
+        "title": "ukisai/Swift-Qwen4-35B-A3B",
+        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "score": 540,
+        "score_label": "540 likes · 4,050 downloads",
+        "author": "ukisai",
+        "published": "2026-12-07T18:55:29.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+        "section": "newsletters",
+        "title": "Can you trust Hugging Face downloads as a metric of success?",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-15T12:02:51+00:00",
+        "snippet": "+ a constant acceleration in local model adoption across 2026.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "section": "newsletters",
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+        "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-15T07:03:53+00:00",
+        "snippet": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "section": "newsletters",
+        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-14T13:46:03+00:00",
+        "snippet": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+        "extra_link": null
+      }
+    ]
+  }
+}
