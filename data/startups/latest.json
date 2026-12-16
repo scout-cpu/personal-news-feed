@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-15T20:27:40.870201+00:00",
+  "fetched_at": "2026-12-16T12:34:38.453091+00:00",
   "items": [
     {
       "id": "3e42706c7dabfdad",
@@ -13,11 +13,11 @@
       "investor_url": "https://startups.gallery/investors/new-enterprise-associates",
       "source_url": "https://x.com/eric_ho/status/2132885129240686971?a=Ou1Q0FnLHAiZhScLDaM&s=20",
       "logo_url": "https://framerusercontent.com/images/wkDOupU2sZ3nF3cI2iWmTAegAng.jpeg?width=200&height=200",
-      "logo": "static/startups/images/e8eac19d646de817707c.jpg",
-      "description": "Goodfire: Advancing AI interpretability research. Founded in 2024. See Goodfire’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/0f7d8f3d1a4a5135153e.jpg",
       "image_url": "https://framerusercontent.com/images/mM7I8t1qYvkusk0aIHBbno1WIU.jpeg?width=1280&height=720",
-      "image_kind": "company artwork"
+      "description": "Goodfire: Advancing AI interpretability research. Founded in 2024. See Goodfire’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/e8eac19d646de817707c.jpg"
     },
     {
       "id": "04e8894c06b7ff79",
@@ -30,11 +30,11 @@
       "investor_url": "https://startups.gallery/investors/andreessen-horowitz",
       "source_url": "https://www.linkedin.com/pulse/introducing-manifest-manifestsh-cfexc/?trackingId=VcKJ2hH%2Fh%2FdhRlQ0jKd0pA%3D%3D",
       "logo_url": "https://framerusercontent.com/images/UWhTwf6LbL2Blkoq2BMPHHTu8GM.jpeg?width=200&height=200",
-      "logo": "static/startups/images/b3ff42a330254e7700ad.jpg",
-      "description": "Manifest: Eval-driven development. Founded in 2026. See Manifest’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/80d794202061b42abad1.png",
       "image_url": "https://framerusercontent.com/images/S0CcY5Q47nybB9tCJ7SezvuwPLA.png?width=1200&height=630",
-      "image_kind": "company artwork"
+      "description": "Manifest: Eval-driven development. Founded in 2026. See Manifest’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/b3ff42a330254e7700ad.jpg"
     },
     {
       "id": "fa2a24a395367da5",
@@ -47,11 +47,11 @@
       "investor_url": "https://startups.gallery/investors/greenoaks",
       "source_url": "https://x.com/dan_lahav/status/2132839306079219977?a=VDizEB9D5UkpS2Qw94k&s=20",
       "logo_url": "https://framerusercontent.com/images/b9bdFk1DVeFzV152thaBEtWlTQc.webp?width=200&height=200",
-      "logo": "static/startups/images/dd0030ba501d5a92c5f8.jpg",
-      "description": "Irregular: Frontier AI security. Founded in 2023. See Irregular’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/ef2c7308332fa82e68cb.jpg",
       "image_url": "https://framerusercontent.com/images/b5mkyFaYdBpMGKFY4ceou6Ib8.jpeg?width=800&height=471",
-      "image_kind": "company artwork"
+      "description": "Irregular: Frontier AI security. Founded in 2023. See Irregular’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/dd0030ba501d5a92c5f8.jpg"
     },
     {
       "id": "479034ab8bff87ff",
@@ -64,11 +64,11 @@
       "investor_url": "https://startups.gallery/investors/9yards",
       "source_url": "https://x.com/DoppelHQ/status/2132838641361883324?a=F0tcM9tYaPg7CdgBE-4&s=20",
       "logo_url": "https://framerusercontent.com/images/cj1wsy1DeWLrTBHllaxcahXA.png?width=400&height=400",
-      "logo": "static/startups/images/2937c54bf62715f611fc.png",
-      "description": "Doppel: Social engineering defense platform. Founded in 2022. See Doppel’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/19460e736eea8559abb3.png",
       "image_url": "https://framerusercontent.com/images/N7SlgEA6TgvGycED5jt4WhWUvOs.png?width=1200&height=630",
-      "image_kind": "company artwork"
+      "description": "Doppel: Social engineering defense platform. Founded in 2022. See Doppel’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/2937c54bf62715f611fc.png"
     },
     {
       "id": "02f122ca61077db9",
@@ -81,11 +81,11 @@
       "investor_url": "https://startups.gallery/investors/andreessen-horowitz",
       "source_url": "https://www.linkedin.com/posts/jordansanders1_this-fall-westmag-built-1-motor-every-45-activity-7538276773642354688-lf9b?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc",
       "logo_url": "https://framerusercontent.com/images/wltsd1noIprUZNmroIh6asap3c.jpeg?width=200&height=200",
-      "logo": "static/startups/images/0984aa0dbc696a674585.jpg",
-      "description": "Westmag: American robot actuators and drone motors. Founded in 2025. See Westmag’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/d5eb3f7b5581d6b3e277.png",
       "image_url": "https://framerusercontent.com/images/osjyTzsktgSrEnPyM1DpYKlEg.png?width=1200&height=630",
-      "image_kind": "company artwork"
+      "description": "Westmag: American robot actuators and drone motors. Founded in 2025. See Westmag’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/0984aa0dbc696a674585.jpg"
     },
     {
       "id": "6be3a9223781f2d0",
