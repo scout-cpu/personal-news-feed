@@ -1,7 +1,24 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-17T07:26:11.589089+00:00",
+  "fetched_at": "2026-12-18T06:49:41.191696+00:00",
   "items": [
+    {
+      "id": "c74b612d7a0ee3b0",
+      "company": "Crux",
+      "company_url": "https://startups.gallery/companies/crux",
+      "amount": "$100M",
+      "round": "Series C",
+      "date": "2026-12-17",
+      "investor": "G2 Venture Partners",
+      "investor_url": "https://startups.gallery/investors/g2-venture-partners",
+      "source_url": "https://www.crux.com/blog/what-our-100-million-series-c-means-for-crux-clients",
+      "logo_url": "https://framerusercontent.com/images/Y2DwgEAyzXcIC4Cq74xZwKTOE.webp?width=200&height=200",
+      "logo": "static/startups/images/474d94964c616a55d02b.jpg",
+      "description": "Crux: Financing the future of energy. Founded in 2023. See Crux’s funding rounds, investors and open jobs.",
+      "image": "static/startups/images/7ce8a4f3ba5ec3e4f257.jpg",
+      "image_url": "https://framerusercontent.com/images/Cl9fwxGgnNSgLug4nytpmPZrq8.webp?width=2116&height=970",
+      "image_kind": "company artwork"
+    },
     {
       "id": "3e42706c7dabfdad",
       "company": "Goodfire",
@@ -494,23 +511,6 @@
       "description": "Compute Desk: Trade, clear & hedge compute. Founded in 2025. See Compute Desk’s funding rounds, investors and open jobs.",
       "image_kind": "company artwork",
       "logo": "static/startups/images/13bf1c8ca45148b8b30a.jpg"
-    },
-    {
-      "id": "665d589b3e843497",
-      "company": "Codex",
-      "company_url": "https://startups.gallery/companies/codex",
-      "amount": "$30M",
-      "round": "Series A",
-      "date": "2026-11-17",
-      "investor": "Pantera Capital",
-      "investor_url": "https://startups.gallery/investors/pantera-capital",
-      "source_url": "https://www.linkedin.com/posts/codexfx_today-were-excited-to-announce-our-30m-activity-7528474578382356480-L-8Q?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAVW6K4BmlBkZifhsLVjLJJRFyrJJsrdIAc",
-      "logo_url": "https://framerusercontent.com/images/OhRBsrhvjAvV2xOE7vOs0YTLU.webp?width=400&height=400",
-      "image": "static/startups/images/b6b21d240e7244168c73.webp",
-      "image_url": "https://framerusercontent.com/images/gDrUfiL15nJhf3Sclw3DycMUAbI.webp?width=1500&height=500",
-      "description": "Codex: Stablecoin-based cross-border payments. Founded in 2024. See Codex’s funding rounds, investors and open jobs.",
-      "image_kind": "company artwork",
-      "logo": "static/startups/images/5c22d419b0419b02de0e.webp"
     }
   ]
 }
