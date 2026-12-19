@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-18T06:49:41.191696+00:00",
+  "fetched_at": "2026-12-19T06:32:55.211895+00:00",
   "items": [
     {
       "id": "c74b612d7a0ee3b0",
@@ -13,11 +13,11 @@
       "investor_url": "https://startups.gallery/investors/g2-venture-partners",
       "source_url": "https://www.crux.com/blog/what-our-100-million-series-c-means-for-crux-clients",
       "logo_url": "https://framerusercontent.com/images/Y2DwgEAyzXcIC4Cq74xZwKTOE.webp?width=200&height=200",
-      "logo": "static/startups/images/474d94964c616a55d02b.jpg",
-      "description": "Crux: Financing the future of energy. Founded in 2023. See Crux’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/7ce8a4f3ba5ec3e4f257.jpg",
       "image_url": "https://framerusercontent.com/images/Cl9fwxGgnNSgLug4nytpmPZrq8.webp?width=2116&height=970",
-      "image_kind": "company artwork"
+      "description": "Crux: Financing the future of energy. Founded in 2023. See Crux’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/474d94964c616a55d02b.jpg"
     },
     {
       "id": "3e42706c7dabfdad",
