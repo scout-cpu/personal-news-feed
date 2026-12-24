@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:32:17.558827+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-51019938",
+        "section": "hackernews",
+        "title": "Tell HN: Claude is stopping my everything",
+        "url": "https://news.ycombinator.com/item?id=51019938",
+        "score": 1599,
+        "score_label": "1599 points",
+        "author": "cik",
+        "published": "2026-12-23T08:07:08+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51019938"
+        }
+      },
+      {
+        "id": "hn-51022703",
+        "section": "hackernews",
+        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "score": 577,
+        "score_label": "577 points",
+        "author": "cromka",
+        "published": "2026-12-23T13:19:20+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51022703"
+        }
+      },
+      {
+        "id": "hn-51027707",
+        "section": "hackernews",
+        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "score": 524,
+        "score_label": "524 points",
+        "author": "stackghost",
+        "published": "2026-12-23T19:26:21+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51027707"
+        }
+      },
+      {
+        "id": "hn-51020354",
+        "section": "hackernews",
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "score": 523,
+        "score_label": "523 points",
+        "author": "fouc",
+        "published": "2026-12-23T08:57:45+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51020354"
+        }
+      },
+      {
+        "id": "hn-51026332",
+        "section": "hackernews",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "score": 412,
+        "score_label": "412 points",
+        "author": "hubraumhugo",
+        "published": "2026-12-23T17:46:50+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51026332"
+        }
+      },
+      {
+        "id": "hn-51022963",
+        "section": "hackernews",
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "score": 316,
+        "score_label": "316 points",
+        "author": "erfanzar",
+        "published": "2026-12-23T13:43:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51022963"
+        }
+      },
+      {
+        "id": "hn-51025030",
+        "section": "hackernews",
+        "title": "Tell HN: Anthropic doesn't need you forever",
+        "url": "https://news.ycombinator.com/item?id=51025030",
+        "score": 252,
+        "score_label": "252 points",
+        "author": "ianmatson",
+        "published": "2026-12-23T16:13:27+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51025030"
+        }
+      },
+      {
+        "id": "hn-51022760",
+        "section": "hackernews",
+        "title": "The great AI freakout is coming",
+        "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+        "score": 195,
+        "score_label": "195 points",
+        "author": "DGAP",
+        "published": "2026-12-23T13:24:42+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51022760"
+        }
+      },
+      {
+        "id": "hn-51028083",
+        "section": "hackernews",
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "score": 156,
+        "score_label": "156 points",
+        "author": "rtam07",
+        "published": "2026-12-23T19:56:25+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51028083"
+        }
+      },
+      {
+        "id": "hn-51027369",
+        "section": "hackernews",
+        "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+        "score": 136,
+        "score_label": "136 points",
+        "author": "Michelangelo11",
+        "published": "2026-12-23T19:02:35+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51027369"
+        }
+      },
+      {
+        "id": "hn-51022452",
+        "section": "hackernews",
+        "title": "Making sense of Anthropic's crypto dump",
+        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+        "score": 116,
+        "score_label": "116 points",
+        "author": "hasheddan",
+        "published": "2026-12-23T12:58:14+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51022452"
+        }
+      },
+      {
+        "id": "hn-51028795",
+        "section": "hackernews",
+        "title": "Anthropic's \"shadow company\" of AI agents",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "score": 96,
+        "score_label": "96 points",
+        "author": "yigalirani",
+        "published": "2026-12-23T20:58:30+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51028795"
+        }
+      },
+      {
+        "id": "hn-51025085",
+        "section": "hackernews",
+        "title": "OpenAI also becomes unusable – what next?",
+        "url": "https://news.ycombinator.com/item?id=51025085",
+        "score": 95,
+        "score_label": "95 points",
+        "author": "bestouff",
+        "published": "2026-12-23T16:17:24+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51025085"
+        }
+      },
+      {
+        "id": "hn-51023360",
+        "section": "hackernews",
+        "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+        "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+        "score": 95,
+        "score_label": "95 points",
+        "author": "pavelrub",
+        "published": "2026-12-23T14:17:17+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51023360"
+        }
+      },
+      {
+        "id": "hn-51033607",
+        "section": "hackernews",
+        "title": "Did OpenAI just ban Codex from composing music through code?",
+        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "score": 73,
+        "score_label": "73 points",
+        "author": "yawnxyz",
+        "published": "2026-12-24T05:23:39+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51033607"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.37536",
+        "section": "papers",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "url": "https://huggingface.co/papers/2612.37536",
+        "score": 69,
+        "score_label": "69 upvotes",
+        "author": "Heng You, Jinyi Liu, Haoran Li et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37536"
+        }
+      },
+      {
+        "id": "paper-2612.39625",
+        "section": "papers",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "url": "https://huggingface.co/papers/2612.39625",
+        "score": 42,
+        "score_label": "42 upvotes",
+        "author": "Venus Team, Weizhi Chen, Sunhao Dai et al.",
+        "published": "2026-12-22T19:00:00.000Z",
+        "snippet": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39625"
+        }
+      },
+      {
+        "id": "paper-2612.35112",
+        "section": "papers",
+        "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.35112",
+        "score": 31,
+        "score_label": "31 upvotes",
+        "author": "Huihui Xu, Lei Chen, Pengcheng Chen et al.",
+        "published": "2026-12-20T19:00:00.000Z",
+        "snippet": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skill…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.35112"
+        }
+      },
+      {
+        "id": "paper-2612.34691",
+        "section": "papers",
+        "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+        "url": "https://huggingface.co/papers/2612.34691",
+        "score": 27,
+        "score_label": "27 upvotes",
+        "author": "Shuqi Lu, Hongwang Xiao, Hui Wang et al.",
+        "published": "2026-12-20T19:00:00.000Z",
+        "snippet": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.34691"
+        }
+      },
+      {
+        "id": "paper-2612.36271",
+        "section": "papers",
+        "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+        "url": "https://huggingface.co/papers/2612.36271",
+        "score": 27,
+        "score_label": "27 upvotes",
+        "author": "MinKyu Lee, Eunseo Koh, Kangmin Seo et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alon…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36271"
+        }
+      },
+      {
+        "id": "paper-2612.37032",
+        "section": "papers",
+        "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+        "url": "https://huggingface.co/papers/2612.37032",
+        "score": 26,
+        "score_label": "26 upvotes",
+        "author": "Yifan Yang, Yanlin Jin, Bowen Yang et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this s…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37032"
+        }
+      },
+      {
+        "id": "paper-2612.37079",
+        "section": "papers",
+        "title": "Parallelizing Flows for One-Pass Action Generation",
+        "url": "https://huggingface.co/papers/2612.37079",
+        "score": 22,
+        "score_label": "22 upvotes",
+        "author": "Kangye Ji, Yanze Zou, Hanyun Cui et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generalit…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37079"
+        }
+      },
+      {
+        "id": "paper-2612.37522",
+        "section": "papers",
+        "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+        "url": "https://huggingface.co/papers/2612.37522",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Douyu Wu, Yinghua Hong, Gengxiong Zhuang et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good posi…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.37522"
+        }
+      },
+      {
+        "id": "paper-2612.36232",
+        "section": "papers",
+        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+        "url": "https://huggingface.co/papers/2612.36232",
+        "score": 20,
+        "score_label": "20 upvotes",
+        "author": "Lixin Wu, Yunfei Liu, Qiao Cheng et al.",
+        "published": "2026-12-21T19:00:00.000Z",
+        "snippet": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable str…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.36232"
+        }
+      },
+      {
+        "id": "paper-2612.38306",
+        "section": "papers",
+        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "url": "https://huggingface.co/papers/2612.38306",
+        "score": 18,
+        "score_label": "18 upvotes",
+        "author": "Guangyang Wu, Zhibin Qin, Wenting Luan et al.",
+        "published": "2026-12-22T19:00:00.000Z",
+        "snippet": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keep…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.38306"
+        }
+      },
+      {
+        "id": "paper-2612.30987",
+        "section": "papers",
+        "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+        "url": "https://huggingface.co/papers/2612.30987",
+        "score": 18,
+        "score_label": "18 upvotes",
+        "author": "Mengqi He, Xin Shen, Xinyu Tian et al.",
+        "published": "2026-12-17T19:00:00.000Z",
+        "snippet": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.30987"
+        }
+      },
+      {
+        "id": "paper-2612.39200",
+        "section": "papers",
+        "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+        "url": "https://huggingface.co/papers/2612.39200",
+        "score": 16,
+        "score_label": "16 upvotes",
+        "author": "Zhen Fang, Xinyu Liu, Zhiming Zhang et al.",
+        "published": "2026-12-22T19:00:00.000Z",
+        "snippet": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must rec…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.39200"
+        }
+      },
+      {
+        "id": "paper-2612.39769",
+        "section": "papers",
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "url": "https://arxiv.org/abs/2612.39769",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
+        "published": "2026-12-23T18:59:57Z",
+        "snippet": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is stil…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39768",
+        "section": "papers",
+        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+        "url": "https://arxiv.org/abs/2612.39768",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.",
+        "published": "2026-12-23T18:59:52Z",
+        "snippet": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions,…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39766",
+        "section": "papers",
+        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+        "url": "https://arxiv.org/abs/2612.39766",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.",
+        "published": "2026-12-23T18:59:41Z",
+        "snippet": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference w…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39754",
+        "section": "papers",
+        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "url": "https://arxiv.org/abs/2612.39754",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
+        "published": "2026-12-23T18:58:02Z",
+        "snippet": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just ref…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39749",
+        "section": "papers",
+        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+        "url": "https://arxiv.org/abs/2612.39749",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Shang Li, Muheng Li, Mohan Jiang et al.",
+        "published": "2026-12-23T18:56:11Z",
+        "snippet": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39747",
+        "section": "papers",
+        "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+        "url": "https://arxiv.org/abs/2612.39747",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Kamrul Hasan",
+        "published": "2026-12-23T18:54:28Z",
+        "snippet": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39744",
+        "section": "papers",
+        "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+        "url": "https://arxiv.org/abs/2612.39744",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Lennart Röstel, Johannes Pitz, Leon Sievers et al.",
+        "published": "2026-12-23T18:53:43Z",
+        "snippet": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.39741",
+        "section": "papers",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "url": "https://arxiv.org/abs/2612.39741",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al.",
+        "published": "2026-12-23T18:53:21Z",
+        "snippet": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "section": "models",
+        "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "score": 2577,
+        "score_label": "2,577 likes · 34,632 downloads",
+        "author": "mistralai",
+        "published": "2026-12-16T13:29:19.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-meta-models/Muse-Glimmer-1.5-30B",
+        "section": "models",
+        "title": "meta-models/Muse-Glimmer-1.5-30B",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "score": 1698,
+        "score_label": "1,698 likes · 45,627 downloads",
+        "author": "meta-models",
+        "published": "2026-12-10T21:32:05.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "section": "models",
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "score": 4899,
+        "score_label": "4,899 likes · 175,509 downloads",
+        "author": "deepseek-ai",
+        "published": "2026-12-12T15:40:56.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 11520,
+        "score_label": "11,520 likes · 496,288 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "section": "models",
+        "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "score": 957,
+        "score_label": "957 likes · 14,012 downloads",
+        "author": "nvidia",
+        "published": "2026-12-18T05:31:50.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "section": "models",
+        "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "score": 937,
+        "score_label": "937 likes · 8,832 downloads",
+        "author": "mistralai",
+        "published": "2026-12-16T13:27:53.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "section": "models",
+        "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+        "score": 850,
+        "score_label": "850 likes · 2,408,280 downloads",
+        "author": "unsloth",
+        "published": "2026-12-18T22:10:22.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-apple/FLiTo",
+        "section": "models",
+        "title": "apple/FLiTo",
+        "url": "https://huggingface.co/apple/FLiTo",
+        "score": 968,
+        "score_label": "968 likes · 75,403 downloads",
+        "author": "apple",
+        "published": "2026-12-14T20:22:01.000Z",
+        "snippet": "image-to-3d · ml-flito",
+        "extra_link": null
+      },
+      {
+        "id": "model-zai-org/GLM-5.4",
+        "section": "models",
+        "title": "zai-org/GLM-5.4",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "score": 653,
+        "score_label": "653 likes · 328 downloads",
+        "author": "zai-org",
+        "published": "2026-12-01T12:44:53.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "section": "models",
+        "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+        "score": 968,
+        "score_label": "968 likes · 2,794,246 downloads",
+        "author": "AtomicChat",
+        "published": "2026-12-18T22:33:28.000Z",
+        "snippet": "image-text-to-text · gguf",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/openai-agentic-modes/",
+        "section": "newsletters",
+        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "url": "https://latent.space/p/openai-agentic-modes/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-23T15:00:00+00:00",
+        "snippet": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-openhands-micro1/",
+        "section": "newsletters",
+        "title": "[AINews] The $100M market for your company's data",
+        "url": "https://latent.space/p/ainews-openhands-micro1/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-23T07:44:11+00:00",
+        "snippet": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "section": "newsletters",
+        "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-22T03:18:21+00:00",
+        "snippet": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+        "section": "newsletters",
+        "title": "Is It Still Worth Learning to Code in the Age of AI?",
+        "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+        "score": null,
+        "score_label": "Ahead of AI",
+        "author": "Ahead of AI",
+        "published": "2026-12-21T23:10:40+00:00",
+        "snippet": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth learning to code?&#8221;",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+        "section": "newsletters",
+        "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+        "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+        "score": null,
+        "score_label": "Ahead of AI",
+        "author": "Ahead of AI",
+        "published": "2026-12-21T22:53:28+00:00",
+        "snippet": "Hi, I&#8217;m Sebastian Raschka.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "section": "newsletters",
+        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-21T19:58:55+00:00",
+        "snippet": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+        "section": "newsletters",
+        "title": "Machines I Built in My Sleep",
+        "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+        "score": null,
+        "score_label": "One Useful Thing",
+        "author": "One Useful Thing",
+        "published": "2026-12-21T19:38:51+00:00",
+        "snippet": "Led by Opus 5.6, things are changing fast",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/yc-ai/",
+        "section": "newsletters",
+        "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "url": "https://latent.space/p/yc-ai/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-21T16:00:00+00:00",
+        "snippet": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker)…",
+        "extra_link": null
+      }
+    ]
+  }
+}
