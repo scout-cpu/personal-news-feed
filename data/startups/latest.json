@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-24T07:32:22.936781+00:00",
+  "fetched_at": "2026-12-25T07:46:16.616345+00:00",
   "items": [
     {
       "id": "e77f52df6a485c8d",
@@ -13,11 +13,11 @@
       "investor_url": "https://startups.gallery/investors/union-square-ventures",
       "source_url": "https://earendil.com/posts/announcing-roam-and-seed/",
       "logo_url": "https://framerusercontent.com/images/PDKbCYRlu9nCHjLq0ge1PRI0k0w.png?width=400&height=400",
-      "logo": "static/startups/images/25d5abc9f1f6df248b07.png",
-      "description": "Earendil: Open source AI model harness. Founded in 2025. See Earendil’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/d9bdff6e562f1a661e0f.png",
       "image_url": "https://framerusercontent.com/images/LyNIOx9jj7u6G0yFLPuFiCYS5Qc.png?width=1244&height=700",
-      "image_kind": "company artwork"
+      "description": "Earendil: Open source AI model harness. Founded in 2025. See Earendil’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/25d5abc9f1f6df248b07.png"
     },
     {
       "id": "b750df86d7e075b0",
@@ -30,11 +30,11 @@
       "investor_url": "https://startups.gallery/investors/founders-fund",
       "source_url": "https://x.com/peterdolan/status/2133544225350332559",
       "logo_url": "https://framerusercontent.com/images/I0mAAKZe48QtUR8xQ19h8xDpwU.png?width=400&height=400",
-      "logo": "static/startups/images/8764fe9f71bd60de6597.png",
-      "description": "Vertical: The autonomous engineer. Founded in 2026. See Vertical’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/2fcb041d1ff6c69b793d.png",
       "image_url": "https://framerusercontent.com/images/87GaUxFu0Q9VcoayU6sJdZjkfc.png?width=1500&height=500",
-      "image_kind": "company artwork"
+      "description": "Vertical: The autonomous engineer. Founded in 2026. See Vertical’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/8764fe9f71bd60de6597.png"
     },
     {
       "id": "c74b612d7a0ee3b0",
@@ -64,11 +64,11 @@
       "investor_url": "https://startups.gallery/investors/goodwater-capital",
       "source_url": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV",
       "logo_url": "https://framerusercontent.com/images/oRqRtyTQbB1VJb9rMj6uIGfDTo.png?width=400&height=400",
-      "logo": "static/startups/images/51b66eacf2d579279321.png",
-      "description": "Launchpoint: The neo-marketing firm for scaled distribution. Founded in 2026. See Launchpoint’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/51b66eacf2d579279321.png",
       "image_url": "https://framerusercontent.com/images/oRqRtyTQbB1VJb9rMj6uIGfDTo.png?width=400&height=400",
-      "image_kind": "logo"
+      "description": "Launchpoint: The neo-marketing firm for scaled distribution. Founded in 2026. See Launchpoint’s funding rounds, investors and open jobs.",
+      "image_kind": "logo",
+      "logo": "static/startups/images/51b66eacf2d579279321.png"
     },
     {
       "id": "9e3bf8a749d47ad5",
@@ -81,11 +81,11 @@
       "investor_url": "https://startups.gallery/investors/menlo-ventures",
       "source_url": "https://www.businesswire.com/news/home/20261215296687/en/ScaleDown-Raises-%245M-Pre-Seed-from-Menlo-Ventures",
       "logo_url": "https://framerusercontent.com/images/1b9m2BzpjkNpJxNVnHYgg1A5WeU.png?width=400&height=400",
-      "logo": "static/startups/images/a7600008bfcb7e526702.png",
-      "description": "ScaleDown: Constrained decoding models. Founded in 2026. See ScaleDown’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/4d4d2461df71f8900883.png",
       "image_url": "https://framerusercontent.com/images/78UfHNMO7UKqIloLfvh8VQ21dQ.png?width=1376&height=768",
-      "image_kind": "company artwork"
+      "description": "ScaleDown: Constrained decoding models. Founded in 2026. See ScaleDown’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/a7600008bfcb7e526702.png"
     },
     {
       "id": "3e42706c7dabfdad",
@@ -421,11 +421,11 @@
       "investor_url": "https://startups.gallery/investors/accel",
       "source_url": "https://www.mint.security/blog/introducing-mint-security",
       "logo_url": "https://framerusercontent.com/images/XKIcgqk7pXFurSdmG7FwlEhyJ4.png?width=400&height=400",
-      "logo": "static/startups/images/7ee8cbd5e09c5f4a214d.png",
-      "description": "Mint: Agent security that just works. Founded in 2026. See Mint’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/d211d1742294b49bcdd8.png",
       "image_url": "https://framerusercontent.com/images/Fz0i5KMA7QIUK187nyqqVlMSo.png?width=1200&height=630",
-      "image_kind": "company artwork"
+      "description": "Mint: Agent security that just works. Founded in 2026. See Mint’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/7ee8cbd5e09c5f4a214d.png"
     },
     {
       "id": "a250bdb003ae9937",
