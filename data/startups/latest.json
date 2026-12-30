@@ -1,6 +1,6 @@
 {
   "source": "https://startups.gallery/news",
-  "fetched_at": "2026-12-29T08:29:45.248312+00:00",
+  "fetched_at": "2026-12-30T08:04:37.277644+00:00",
   "items": [
     {
       "id": "e77f52df6a485c8d",
@@ -421,11 +421,11 @@
       "investor_url": "https://startups.gallery/investors/generation-investment-management",
       "source_url": "https://www.goaugment.com/blog/augment-100m-series-b",
       "logo_url": "https://framerusercontent.com/images/pNdAEuN3n1pXQ0lKcaBp1hm5WMA.webp?width=200&height=200",
-      "logo": "static/startups/images/63fbd6c70ff721ddc07a.jpg",
-      "description": "Augment: The AI operating platform for supply chain. Founded in 2024. See Augment’s funding rounds, investors and open jobs.",
       "image": "static/startups/images/4a17e4daba3047438fc2.png",
       "image_url": "https://framerusercontent.com/images/hYTkXfUxYj558HcJLnhl8l2ogig.png?width=2400&height=1260",
-      "image_kind": "company artwork"
+      "description": "Augment: The AI operating platform for supply chain. Founded in 2024. See Augment’s funding rounds, investors and open jobs.",
+      "image_kind": "company artwork",
+      "logo": "static/startups/images/63fbd6c70ff721ddc07a.jpg"
     },
     {
       "id": "a250bdb003ae9937",

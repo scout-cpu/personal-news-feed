@@ -1,0 +1,720 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T08:04:05.344985+00:00",
+  "errors": [],
+  "sections": {
+    "hackernews": [
+      {
+        "id": "hn-51104148",
+        "section": "hackernews",
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "score": 940,
+        "score_label": "940 points",
+        "author": "mudil",
+        "published": "2026-12-29T14:26:54+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51104148"
+        }
+      },
+      {
+        "id": "hn-51102198",
+        "section": "hackernews",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "score": 706,
+        "score_label": "706 points",
+        "author": "g0xA52A2A",
+        "published": "2026-12-29T11:37:46+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51102198"
+        }
+      },
+      {
+        "id": "hn-51107845",
+        "section": "hackernews",
+        "title": "Why Anthropic is a bad company",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "score": 700,
+        "score_label": "700 points",
+        "author": "arlogilbert",
+        "published": "2026-12-29T18:35:08+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51107845"
+        }
+      },
+      {
+        "id": "hn-51101985",
+        "section": "hackernews",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "score": 644,
+        "score_label": "644 points",
+        "author": "frabjoused",
+        "published": "2026-12-29T11:12:53+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51101985"
+        }
+      },
+      {
+        "id": "hn-51105330",
+        "section": "hackernews",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "score": 510,
+        "score_label": "510 points",
+        "author": "CostasSarantino",
+        "published": "2026-12-29T15:45:09+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51105330"
+        }
+      },
+      {
+        "id": "hn-51114459",
+        "section": "hackernews",
+        "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+        "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+        "score": 278,
+        "score_label": "278 points",
+        "author": "fireflysentinel",
+        "published": "2026-12-30T04:39:27+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51114459"
+        }
+      },
+      {
+        "id": "hn-51104266",
+        "section": "hackernews",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "score": 223,
+        "score_label": "223 points",
+        "author": "saretup",
+        "published": "2026-12-29T14:34:56+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51104266"
+        }
+      },
+      {
+        "id": "hn-51104907",
+        "section": "hackernews",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "score": 205,
+        "score_label": "205 points",
+        "author": "isoprophlex",
+        "published": "2026-12-29T15:18:47+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51104907"
+        }
+      },
+      {
+        "id": "hn-51101800",
+        "section": "hackernews",
+        "title": "Anthropic has lost the plot",
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "score": 194,
+        "score_label": "194 points",
+        "author": "Anon84",
+        "published": "2026-12-29T10:49:54+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51101800"
+        }
+      },
+      {
+        "id": "hn-51102137",
+        "section": "hackernews",
+        "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+        "url": "https://github.com/colombo-77/trapman",
+        "score": 104,
+        "score_label": "104 points",
+        "author": "champike",
+        "published": "2026-12-29T11:30:35+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51102137"
+        }
+      },
+      {
+        "id": "hn-51109718",
+        "section": "hackernews",
+        "title": "Trust in Claude Is Eroding",
+        "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "score": 99,
+        "score_label": "99 points",
+        "author": "coloneltcb",
+        "published": "2026-12-29T20:46:58+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51109718"
+        }
+      },
+      {
+        "id": "hn-51105698",
+        "section": "hackernews",
+        "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+        "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+        "score": 99,
+        "score_label": "99 points",
+        "author": "leventhorizon",
+        "published": "2026-12-29T16:08:33+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51105698"
+        }
+      },
+      {
+        "id": "hn-51108219",
+        "section": "hackernews",
+        "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+        "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+        "score": 87,
+        "score_label": "87 points",
+        "author": "darklight1",
+        "published": "2026-12-29T19:02:16+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51108219"
+        }
+      },
+      {
+        "id": "hn-51113632",
+        "section": "hackernews",
+        "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "score": 85,
+        "score_label": "85 points",
+        "author": "graylien",
+        "published": "2026-12-30T02:47:06+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51113632"
+        }
+      },
+      {
+        "id": "hn-51104172",
+        "section": "hackernews",
+        "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+        "url": "https://news.ycombinator.com/item?id=51104172",
+        "score": 76,
+        "score_label": "76 points",
+        "author": "go_elmo",
+        "published": "2026-12-29T14:28:09+00:00",
+        "snippet": "",
+        "extra_link": {
+          "label": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=51104172"
+        }
+      }
+    ],
+    "papers": [
+      {
+        "id": "paper-2612.44721",
+        "section": "papers",
+        "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+        "url": "https://huggingface.co/papers/2612.44721",
+        "score": 74,
+        "score_label": "74 upvotes",
+        "author": "Haoxing Chen, Kun Chen, Xueyi Chen et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio d…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44721"
+        }
+      },
+      {
+        "id": "paper-2612.45408",
+        "section": "papers",
+        "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+        "url": "https://huggingface.co/papers/2612.45408",
+        "score": 61,
+        "score_label": "61 upvotes",
+        "author": "Dianyi Wang, Leheyi De, Shu Yao et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between i…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45408"
+        }
+      },
+      {
+        "id": "paper-2612.44245",
+        "section": "papers",
+        "title": "When Agents Can Rewrite Model Weights",
+        "url": "https://huggingface.co/papers/2612.44245",
+        "score": 60,
+        "score_label": "60 upvotes",
+        "author": "Yutao Sun, Yue Xu, Mingshuai Chen et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.44245"
+        }
+      },
+      {
+        "id": "paper-2612.45409",
+        "section": "papers",
+        "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+        "url": "https://huggingface.co/papers/2612.45409",
+        "score": 53,
+        "score_label": "53 upvotes",
+        "author": "Yanghao Wang, Hongrui Wang, Dong Liang et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled application…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45409"
+        }
+      },
+      {
+        "id": "paper-2612.43788",
+        "section": "papers",
+        "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+        "url": "https://huggingface.co/papers/2612.43788",
+        "score": 33,
+        "score_label": "33 upvotes",
+        "author": "Ziming Li, Jiatan Huang, Xiaoguang Guo et al.",
+        "published": "2026-12-26T19:00:00.000Z",
+        "snippet": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.43788"
+        }
+      },
+      {
+        "id": "paper-2612.45387",
+        "section": "papers",
+        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+        "url": "https://huggingface.co/papers/2612.45387",
+        "score": 33,
+        "score_label": "33 upvotes",
+        "author": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-rob…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45387"
+        }
+      },
+      {
+        "id": "paper-2612.45443",
+        "section": "papers",
+        "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+        "url": "https://huggingface.co/papers/2612.45443",
+        "score": 30,
+        "score_label": "30 upvotes",
+        "author": "Zimu Zhang, Chenghong Li, Ziming Quan et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework t…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45443"
+        }
+      },
+      {
+        "id": "paper-2612.45348",
+        "section": "papers",
+        "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+        "url": "https://huggingface.co/papers/2612.45348",
+        "score": 21,
+        "score_label": "21 upvotes",
+        "author": "Yunqiao Yang, Yuhao Liu, Jiale Yuan et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itse…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45348"
+        }
+      },
+      {
+        "id": "paper-2612.45136",
+        "section": "papers",
+        "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+        "url": "https://huggingface.co/papers/2612.45136",
+        "score": 19,
+        "score_label": "19 upvotes",
+        "author": "Tianyi Xiong, Chenxi Liu, Chunyuan Deng et al.",
+        "published": "2026-12-27T19:00:00.000Z",
+        "snippet": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect an…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.45136"
+        }
+      },
+      {
+        "id": "paper-2612.42665",
+        "section": "papers",
+        "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+        "url": "https://huggingface.co/papers/2612.42665",
+        "score": 19,
+        "score_label": "19 upvotes",
+        "author": "Hoang-Nhat Nguyen, Nguyen Bao Anh, Chen Change Loy",
+        "published": "2026-12-25T19:00:00.000Z",
+        "snippet": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details n…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.42665"
+        }
+      },
+      {
+        "id": "paper-2612.47147",
+        "section": "papers",
+        "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+        "url": "https://huggingface.co/papers/2612.47147",
+        "score": 18,
+        "score_label": "18 upvotes",
+        "author": "Siyuan Ma, Ruotian Peng, Yuntian Wang et al.",
+        "published": "2026-12-28T19:00:00.000Z",
+        "snippet": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construct…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.47147"
+        }
+      },
+      {
+        "id": "paper-2612.43752",
+        "section": "papers",
+        "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+        "url": "https://huggingface.co/papers/2612.43752",
+        "score": 18,
+        "score_label": "18 upvotes",
+        "author": "Yuzhuo Chen, Xinyu Wang, Huafeng Shi et al.",
+        "published": "2026-12-26T19:00:00.000Z",
+        "snippet": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels.…",
+        "extra_link": {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.43752"
+        }
+      },
+      {
+        "id": "paper-2612.47187",
+        "section": "papers",
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "url": "https://arxiv.org/abs/2612.47187",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Yuxuan Wu, Gus Xia",
+        "published": "2026-12-29T18:59:37Z",
+        "snippet": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47176",
+        "section": "papers",
+        "title": "Toner: Improving Muon and AdamW with Input Geometry",
+        "url": "https://arxiv.org/abs/2612.47176",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al.",
+        "published": "2026-12-29T18:55:38Z",
+        "snippet": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account f…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47173",
+        "section": "papers",
+        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+        "url": "https://arxiv.org/abs/2612.47173",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong",
+        "published": "2026-12-29T18:54:34Z",
+        "snippet": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47170",
+        "section": "papers",
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "url": "https://arxiv.org/abs/2612.47170",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Dongda Li, Senem Velipasalar",
+        "published": "2026-12-29T18:53:44Z",
+        "snippet": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47169",
+        "section": "papers",
+        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+        "url": "https://arxiv.org/abs/2612.47169",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Egor Surkov, Andrey Savochkin, Grigorii Gulii et al.",
+        "published": "2026-12-29T18:53:31Z",
+        "snippet": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serv…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47167",
+        "section": "papers",
+        "title": "Poisson Limits of Bernoulli Bandits",
+        "url": "https://arxiv.org/abs/2612.47167",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Wenjia Ba, Lin Fan, Peter W. Glynn et al.",
+        "published": "2026-12-29T18:52:23Z",
+        "snippet": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47164",
+        "section": "papers",
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "url": "https://arxiv.org/abs/2612.47164",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon et al.",
+        "published": "2026-12-29T18:51:40Z",
+        "snippet": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.…",
+        "extra_link": null
+      },
+      {
+        "id": "paper-2612.47157",
+        "section": "papers",
+        "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+        "url": "https://arxiv.org/abs/2612.47157",
+        "score": null,
+        "score_label": "new on arXiv",
+        "author": "Deepti Gupta, Lulu Xie, Akshay Mhatre et al.",
+        "published": "2026-12-29T18:48:09Z",
+        "snippet": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for…",
+        "extra_link": null
+      }
+    ],
+    "models": [
+      {
+        "id": "model-TelegramMessenger/TinyASR",
+        "section": "models",
+        "title": "TelegramMessenger/TinyASR",
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "score": 2248,
+        "score_label": "2,248 likes · 0 downloads",
+        "author": "TelegramMessenger",
+        "published": "2026-12-17T03:48:21.000Z",
+        "snippet": "automatic-speech-recognition · tinyasr",
+        "extra_link": null
+      },
+      {
+        "id": "model-zai-org/GLM-5.4",
+        "section": "models",
+        "title": "zai-org/GLM-5.4",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "score": 1362,
+        "score_label": "1,362 likes · 19,682 downloads",
+        "author": "zai-org",
+        "published": "2026-12-01T12:44:53.000Z",
+        "snippet": "text-generation · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-FermionResearch/Neutrino-2",
+        "section": "models",
+        "title": "FermionResearch/Neutrino-2",
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "score": 1045,
+        "score_label": "1,045 likes · 17,366 downloads",
+        "author": "FermionResearch",
+        "published": "2026-12-23T13:48:21.000Z",
+        "snippet": "text-generation",
+        "extra_link": null
+      },
+      {
+        "id": "model-meta-models/Muse-Glimmer-1.5-30B",
+        "section": "models",
+        "title": "meta-models/Muse-Glimmer-1.5-30B",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "score": 2435,
+        "score_label": "2,435 likes · 99,263 downloads",
+        "author": "meta-models",
+        "published": "2026-12-10T21:32:05.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-Qwen/Qwen4-35B-A3B",
+        "section": "models",
+        "title": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "score": 12362,
+        "score_label": "12,362 likes · 600,651 downloads",
+        "author": "Qwen",
+        "published": "2026-12-03T02:45:46.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "section": "models",
+        "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "score": 3193,
+        "score_label": "3,193 likes · 57,587 downloads",
+        "author": "mistralai",
+        "published": "2026-12-16T13:29:19.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      },
+      {
+        "id": "model-neuphonic/neutts-mini-1",
+        "section": "models",
+        "title": "neuphonic/neutts-mini-1",
+        "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+        "score": 822,
+        "score_label": "822 likes · 14,764 downloads",
+        "author": "neuphonic",
+        "published": "2026-12-15T14:57:55.000Z",
+        "snippet": "text-to-speech",
+        "extra_link": null
+      },
+      {
+        "id": "model-sand-ai/MAGI-2",
+        "section": "models",
+        "title": "sand-ai/MAGI-2",
+        "url": "https://huggingface.co/sand-ai/MAGI-2",
+        "score": 549,
+        "score_label": "549 likes · 80 downloads",
+        "author": "sand-ai",
+        "published": "2026-12-20T10:55:29.000Z",
+        "snippet": "text-to-video · magi-2",
+        "extra_link": null
+      },
+      {
+        "id": "model-tencent/Hy4.1-flash",
+        "section": "models",
+        "title": "tencent/Hy4.1-flash",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "score": 698,
+        "score_label": "698 likes · 9,351 downloads",
+        "author": "tencent",
+        "published": "2026-12-22T12:27:47.000Z",
+        "snippet": "image-text-to-text · transformers",
+        "extra_link": null
+      },
+      {
+        "id": "model-inclusionAI/Ling-3.3-flash",
+        "section": "models",
+        "title": "inclusionAI/Ling-3.3-flash",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "score": 602,
+        "score_label": "602 likes · 5,308 downloads",
+        "author": "inclusionAI",
+        "published": "2026-12-24T06:30:25.000Z",
+        "snippet": "image-text-to-text",
+        "extra_link": null
+      }
+    ],
+    "newsletters": [
+      {
+        "id": "nl-https://latent.space/p/dailygram/",
+        "section": "newsletters",
+        "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+        "url": "https://latent.space/p/dailygram/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-29T21:57:06+00:00",
+        "snippet": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head…",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+        "section": "newsletters",
+        "title": "2026 Interconnects year in review",
+        "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+        "score": null,
+        "score_label": "Interconnects",
+        "author": "Interconnects",
+        "published": "2026-12-29T21:40:05+00:00",
+        "snippet": "Four years writing every week about AI.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+        "section": "newsletters",
+        "title": "Monthly Roundup #49: December 2026",
+        "url": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-29T18:56:24+00:00",
+        "snippet": "There will always be one day a month that is not about AI.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ainews-declaude/",
+        "section": "newsletters",
+        "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+        "url": "https://latent.space/p/ainews-declaude/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-29T06:27:20+00:00",
+        "snippet": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://latent.space/p/ai-media-2026/",
+        "section": "newsletters",
+        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+        "url": "https://latent.space/p/ai-media-2026/",
+        "score": null,
+        "score_label": "Latent Space",
+        "author": "Latent Space",
+        "published": "2026-12-28T15:00:00+00:00",
+        "snippet": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+        "section": "newsletters",
+        "title": "Claude Opus 5.6 Is Capable But Troubled",
+        "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-28T12:49:35+00:00",
+        "snippet": "I am a fan of both Opus 5.6 and Astra 6.3.",
+        "extra_link": null
+      },
+      {
+        "id": "nl-https://thezvi.substack.com/p/ode-to-a-wedding",
+        "section": "newsletters",
+        "title": "Ode to a Wedding",
+        "url": "https://thezvi.substack.com/p/ode-to-a-wedding",
+        "score": null,
+        "score_label": "Don't Worry About the Vase",
+        "author": "Don't Worry About the Vase",
+        "published": "2026-12-27T18:14:08+00:00",
+        "snippet": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and u…",
+        "extra_link": null
+      }
+    ]
+  }
+}
